@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Data Center Community Roles Corpus"
+type: dataset
+authors:
+  - family-names: Chala
+    given-names: "Endalkachew H."
+    orcid: "https://orcid.org/0000-0001-6210-6706"
+    affiliation: "Center for an Informed Public, University of Washington"
+version: "0.8"
+date-released: "2026-12-04"
+abstract: "A corpus of job advertisements for community-facing roles in the AI and data center industry, 2024 to 2026, with a codebook."
+license: CC-BY-4.0
