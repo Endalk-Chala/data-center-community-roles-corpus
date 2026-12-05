@@ -1,0 +1,88 @@
+listing_id,field,new_value,reason
+L009,date_listed,2026-08-19,"Posting date as given by the employer's own job board data or page, read 4 Dec 2026."
+L012,date_listed,2026-10-16,"Posting date as given by the employer's own job board data or page, read 4 Dec 2026."
+L013,date_listed,2026-10-18,"Posting date as given by the employer's own job board data or page, read 4 Dec 2026."
+L014,date_listed,2026-10-15,"Posting date as given by the employer's own job board data or page, read 4 Dec 2026."
+L015,date_listed,2026-12-01,"Posting date as given by the employer's own job board data or page, read 4 Dec 2026."
+L020,date_listed,2026-11-19,"Posting date as given by the employer's own job board data or page, read 4 Dec 2026."
+L021,date_listed,2026-12-01,"Posting date as given by the employer's own job board data or page, read 4 Dec 2026."
+L042,date_listed,2026-09-15,"Posting date as given by the employer's own job board data or page, read 4 Dec 2026."
+L017,date_listed,2026-09-15,"Posting date as given by the employer's own job board data or page, read 4 Dec 2026."
+L035,date_listed,2026-07-28,"Posting date as given by the employer's own job board data or page, read 4 Dec 2026."
+L037,date_listed,2026-11-19,"Posting date as given by the employer's own job board data or page, read 4 Dec 2026."
+L039,date_listed,2026-11-13,"Posting date as given by the employer's own job board data or page, read 4 Dec 2026."
+L036,verification_status,removed,The official address returned a page-not-found response on 4 Dec 2026. The posting text was never opened.
+L036,notes,Known only from a search engine's copy of the official page. On 4 Dec 2026 the official address returned page-not-found and the posting was not in Amazon's job search. Text never captured.,The official address returned a page-not-found response on 4 Dec 2026.
+L038,verification_status,removed,The official address returned a page-not-found response on 4 Dec 2026. The posting text was never opened.
+L038,notes,Known only from a search engine's copy of the official page. On 4 Dec 2026 the official address returned page-not-found and the posting was not in Amazon's job search. Text never captured.,The official address returned a page-not-found response on 4 Dec 2026.
+L001,verification_status,removed,The official address returned a page-not-found response on 4 Dec 2026.
+L001,notes,Confirmed on Meta's site on 3 Dec 2026. On 4 Dec 2026 the official address showed Meta's page-not-found message. Text never captured.,The official address returned a page-not-found response on 4 Dec 2026.
+L016,title,"Community Engagement Lead, Texas","Official page opened and its text captured, 4 Dec 2026."
+L016,location,Texas (remote),"Official page opened and its text captured, 4 Dec 2026."
+L016,date_listed,2026-11-19,"Official page opened and its text captured, 4 Dec 2026."
+L016,salary_min_usd,176000,"Official page opened and its text captured, 4 Dec 2026."
+L016,salary_max_usd,248000,"Official page opened and its text captured, 4 Dec 2026."
+L016,verification_status,confirmed_listed,"Official page opened and its text captured, 4 Dec 2026."
+L016,source_type,official,"Official page opened and its text captured, 4 Dec 2026."
+L016,source_name,OpenAI careers (Ashby),"Official page opened and its text captured, 4 Dec 2026."
+L016,source_url,https://jobs.ashbyhq.com/openai/b5a6e300-5f33-4ac8-9fb3-11578e5cdd14,"Official page opened and its text captured, 4 Dec 2026."
+L016,summary,"Official text. Primary bridge between OpenAI and communities in Texas; spans engagement, communications and reputation management. Duties include proactive communications to address concerns and reduce the risk of opposition, and monitoring community sentiment.","Official page opened and its text captured, 4 Dec 2026."
+L016,notes,"Full text captured from the official page and checked against it by checksum, 4 Dec 2026. First recorded from a news report.","Official page opened and its text captured, 4 Dec 2026."
+L024,title,"Regional Managing Director, Data Center Community, Phoenix Metro","Official page opened and its text captured, 4 Dec 2026."
+L024,location,"Phoenix, AZ","Official page opened and its text captured, 4 Dec 2026."
+L024,date_listed,2026-11-20,"Official page opened and its text captured, 4 Dec 2026."
+L024,salary_min_usd,132200,"Official page opened and its text captured, 4 Dec 2026."
+L024,salary_max_usd,258000,"Official page opened and its text captured, 4 Dec 2026."
+L024,verification_status,confirmed_listed,"Official page opened and its text captured, 4 Dec 2026."
+L024,source_type,official,"Official page opened and its text captured, 4 Dec 2026."
+L024,source_name,Microsoft careers,"Official page opened and its text captured, 4 Dec 2026."
+L024,source_url,https://apply.careers.microsoft.com/careers/job/1970393557076006,"Official page opened and its text captured, 4 Dec 2026."
+L024,summary,Official text. Chief local spokesperson and community leader for a data center region; leads a Community Manager and a Communications Manager. The overview calls local trust and community benefit central to Microsoft's long-term license to operate.,"Official page opened and its text captured, 4 Dec 2026."
+L024,notes,"Full text captured from the official page and checked against it by checksum, 4 Dec 2026. First recorded from a mirror that also listed Atlanta Metro and Pecos, TX; those two were not in Microsoft's careers search on 4 Dec 2026.","Official page opened and its text captured, 4 Dec 2026."
+L040,title,"Regional Managing Director, Data Center Community, Columbus, OH","Official page opened and its text captured, 4 Dec 2026."
+L040,date_listed,2026-11-24,"Official page opened and its text captured, 4 Dec 2026."
+L040,salary_min_usd,132200,"Official page opened and its text captured, 4 Dec 2026."
+L040,salary_max_usd,258000,"Official page opened and its text captured, 4 Dec 2026."
+L040,verification_status,confirmed_listed,"Official page opened and its text captured, 4 Dec 2026."
+L040,source_type,official,"Official page opened and its text captured, 4 Dec 2026."
+L040,source_name,Microsoft careers,"Official page opened and its text captured, 4 Dec 2026."
+L040,source_url,https://apply.careers.microsoft.com/careers/job/1970393557022516,"Official page opened and its text captured, 4 Dec 2026."
+L040,summary,"Official text. Same role text as Phoenix (L024), with a longer list of preferred qualifications, including experience with local permitting, zoning and issue advocacy.","Official page opened and its text captured, 4 Dec 2026."
+L040,notes,"Full text captured from the official page and checked against it by checksum, 4 Dec 2026. First recorded from an Indeed page.","Official page opened and its text captured, 4 Dec 2026."
+L028,date_listed,2026-08-03,"Official page opened and its text captured, 4 Dec 2026."
+L028,salary_min_usd,114600,"Official page opened and its text captured, 4 Dec 2026."
+L028,salary_max_usd,234600,"Official page opened and its text captured, 4 Dec 2026."
+L028,verification_status,confirmed_listed,"Official page opened and its text captured, 4 Dec 2026."
+L028,source_type,official,"Official page opened and its text captured, 4 Dec 2026."
+L028,source_name,Oracle careers,"Official page opened and its text captured, 4 Dec 2026."
+L028,source_url,https://careers.oracle.com/en/sites/jobsearch/job/340824,"Official page opened and its text captured, 4 Dec 2026."
+L028,summary,Official text. Central program manager for the OCI Community Relations team; builds processes and tools so Community Engagement Managers can focus on local relationships. Not a site-level role.,"Official page opened and its text captured, 4 Dec 2026."
+L028,notes,"Full text captured from the official page and checked against it by checksum, 4 Dec 2026. First recorded from a mirror.","Official page opened and its text captured, 4 Dec 2026."
+L025,verification_status,confirmed_listed,Seen in the employer's own careers search list on 4 Dec 2026. Text not captured.
+L025,source_type,official,Seen in the employer's own careers search list on 4 Dec 2026. Text not captured.
+L025,source_name,Microsoft careers,Seen in the employer's own careers search list on 4 Dec 2026. Text not captured.
+L025,source_url,https://apply.careers.microsoft.com/careers/job/1970393557001345,Seen in the employer's own careers search list on 4 Dec 2026. Text not captured.
+L025,official_url,https://apply.careers.microsoft.com/careers/job/1970393557001345,Seen in the employer's own careers search list on 4 Dec 2026. Text not captured.
+L025,last_checked,2026-12-04,Seen in the employer's own careers search list on 4 Dec 2026. Text not captured.
+L041,verification_status,confirmed_listed,Seen in the employer's own careers search list on 4 Dec 2026. Text not captured.
+L041,source_type,official,Seen in the employer's own careers search list on 4 Dec 2026. Text not captured.
+L041,source_name,Microsoft careers,Seen in the employer's own careers search list on 4 Dec 2026. Text not captured.
+L041,source_url,https://apply.careers.microsoft.com/careers/job/1970393557073404,Seen in the employer's own careers search list on 4 Dec 2026. Text not captured.
+L041,official_url,https://apply.careers.microsoft.com/careers/job/1970393557073404,Seen in the employer's own careers search list on 4 Dec 2026. Text not captured.
+L041,last_checked,2026-12-04,Seen in the employer's own careers search list on 4 Dec 2026. Text not captured.
+L006,official_site_check,Not in Meta's careers search results on 4 Dec 2026 (first two result pages read).,Checked against the employer's own job board on 4 Dec 2026.
+L007,official_site_check,Not in Meta's careers search results on 4 Dec 2026 (first two result pages read).,Checked against the employer's own job board on 4 Dec 2026.
+L019,official_site_check,"Not on Fluidstack's job board on 4 Dec 2026 (227 postings, none with a community title).",Checked against the employer's own job board on 4 Dec 2026.
+L022,official_site_check,Not in Microsoft's U.S. careers search on 4 Dec 2026.,Checked against the employer's own job board on 4 Dec 2026.
+L023,official_site_check,Not in Microsoft's U.S. careers search on 4 Dec 2026.,Checked against the employer's own job board on 4 Dec 2026.
+L026,official_site_check,"Not on CoreWeave's job board on 4 Dec 2026 (326 postings, none with a community title).",Checked against the employer's own job board on 4 Dec 2026.
+L027,official_site_check,Not found in Oracle's careers search on 4 Dec 2026.,Checked against the employer's own job board on 4 Dec 2026.
+L031,official_site_check,No posting with this title was in Google's careers search on 4 Dec 2026.,Checked against the employer's own job board on 4 Dec 2026.
+L024,note_append,The Internet Archive snapshot keeps the page title but not the posting text (the page loads its text by script). Save a PDF of the page as the archival record.,Snapshot of L024 opened and checked on 4 Dec 2026; the other Microsoft snapshots were made the same way.
+L040,note_append,The Internet Archive snapshot keeps the page title but not the posting text (the page loads its text by script). Save a PDF of the page as the archival record.,Snapshot of L024 opened and checked on 4 Dec 2026; the other Microsoft snapshots were made the same way.
+L047,note_append,The Internet Archive snapshot keeps the page title but not the posting text (the page loads its text by script). Save a PDF of the page as the archival record.,Snapshot of L024 opened and checked on 4 Dec 2026; the other Microsoft snapshots were made the same way.
+L048,note_append,The Internet Archive snapshot keeps the page title but not the posting text (the page loads its text by script). Save a PDF of the page as the archival record.,Snapshot of L024 opened and checked on 4 Dec 2026; the other Microsoft snapshots were made the same way.
+L049,note_append,The Internet Archive snapshot keeps the page title but not the posting text (the page loads its text by script). Save a PDF of the page as the archival record.,Snapshot of L024 opened and checked on 4 Dec 2026; the other Microsoft snapshots were made the same way.
+L050,note_append,The Internet Archive snapshot keeps the page title but not the posting text (the page loads its text by script). Save a PDF of the page as the archival record.,Snapshot of L024 opened and checked on 4 Dec 2026; the other Microsoft snapshots were made the same way.
+L016,note_append,The Internet Archive snapshot holds the posting text in the page source but does not display it. Save a PDF of the page as the archival record.,Snapshot of L016 opened and checked on 4 Dec 2026; L053 was made the same way.
+L053,note_append,The Internet Archive snapshot holds the posting text in the page source but does not display it. Save a PDF of the page as the archival record.,Snapshot of L016 opened and checked on 4 Dec 2026; L053 was made the same way.

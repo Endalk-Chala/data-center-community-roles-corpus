@@ -1,0 +1,30 @@
+listing_id,field,new_value,reason
+L017,verification_status,confirmed_listed,"Official page opened and its text captured, 4 Dec 2026."
+L017,source_type,official,"Official page opened and its text captured, 4 Dec 2026."
+L017,source_name,Amazon jobs,"Official page opened and its text captured, 4 Dec 2026."
+L017,source_url,https://amazon.jobs/en/jobs/10541572/community-engagement-manager-aws-incommunities,"Official page opened and its text captured, 4 Dec 2026."
+L017,location,"Austin, TX; Houston, TX; Texas portfolio",Wording of the official page.
+L017,date_listed,,The earlier date came from a mirror and is not shown on the official page.
+L017,notes,"Full text captured from the official page and checked against it by checksum, 4 Dec 2026. First recorded from a job board mirror.",Row now rests on the official page.
+L018,verification_status,confirmed_listed,"Official page opened and its text captured, 4 Dec 2026."
+L018,source_type,official,"Official page opened and its text captured, 4 Dec 2026."
+L018,source_name,Google careers,"Official page opened and its text captured, 4 Dec 2026."
+L018,source_url,https://www.google.com/about/careers/applications/jobs/results/89182713449194182,"Official page opened and its text captured, 4 Dec 2026."
+L018,location,Texas (remote eligible),Wording of the official page.
+L018,date_listed,,The earlier date came from a mirror and is not shown on the official page.
+L018,summary,Official text. Stated team: Community Development and Engagement. The team description says it enables data center growth and ensures Google's social license to operate.,Summary replaced with the official wording captured 4 Dec 2026.
+L018,notes,"Full text captured from the official page and checked against it by checksum, 4 Dec 2026. First recorded from an Indeed search page.",Row now rests on the official page.
+L029,verification_status,confirmed_listed,"Official page opened and its text captured, 4 Dec 2026."
+L029,source_type,official,"Official page opened and its text captured, 4 Dec 2026."
+L029,source_name,Google careers,"Official page opened and its text captured, 4 Dec 2026."
+L029,source_url,https://www.google.com/about/careers/applications/jobs/results/92124068114768582,"Official page opened and its text captured, 4 Dec 2026."
+L029,location,Minnesota (remote eligible),Wording of the official page.
+L029,salary_min_usd,159000,Stated on the official page.
+L029,salary_max_usd,230000,Stated on the official page.
+L029,summary,Official text. Stated team: Community Development and Engagement. The team description refers to accelerating infrastructure delivery and protecting Google's license to operate.,Summary replaced with the official wording captured 4 Dec 2026.
+L029,notes,"Full text captured from the official page and checked against it by checksum, 4 Dec 2026. First recorded from a job board mirror. An Arkansas version was reported by the mirror and was not on Google's careers search on 4 Dec 2026.",Row now rests on the official page.
+L030,verification_status,removed,On 4 Dec 2026 the recorded official address showed Google's general job search and no posting. The posting text was never opened.
+L030,notes,"The official address was found in search results on 3 Dec 2026. On 4 Dec 2026 it no longer showed a posting, and no New Mexico listing appeared in Google's careers search. The text was never captured.",Page no longer available.
+L043,source_name,Google careers,Consistent source naming.
+L042,source_name,Amazon jobs,Consistent source naming.
+L039,notes,"Full text captured from the official page and checked against it by checksum, 4 Dec 2026. The page states a salary range for Seattle only; Austin and Arlington are listed as locations without a range. Kept as an adjacent specialist role for a scope sensitivity test.",Capture note.

@@ -1,0 +1,10 @@
+existing_listing_id,company,candidate_job_id,candidate_url,decision,evidence_and_next_step
+L017,Amazon (AWS),10541572,https://amazon.jobs/en/jobs/10541572/community-engagement-manager-aws-incommunities,likely_existing,Official page opened; title and Houston/Austin location match L017; exact mirror identity not established.
+L018,Google,92907729189774022,https://www.google.com/about/careers/applications/jobs/results/92907729189774022-community-development-manager-data-center-strategic-partnerships-office?has_remote=true,likely_existing,Official page opened; Texas hybrid matches L018. Salary USD 188000–274000 plus bonus/equity differs from existing mirror; verify before merging.
+,Google,138974707666821830,https://www.google.com/about/careers/applications/jobs/results/138974707666821830-community-development-manager-data-center-strategic-partnerships-office?page=44&sort_by=date,unresolved,Indexed official description; direct page now says Job not found. Location and possible overlap unknown.
+,Amazon (AWS),10566292,https://www.amazon.jobs/en/jobs/10566292/community-engagement-manager-aws-incommunities-aws-incommunities,unresolved,"Indexed official title and ID; direct page inaccessible, location not established. Resolve possible overlap with existing AWS Texas row."
+,Amazon (AWS),10618525,https://www.amazon.jobs/en/jobs/10618525/program-manager-vendor-management-aws-incommunities,scope_pending,Vendor management role: verify primary community-facing function before inclusion.
+L002;L001;L007,Meta,,,existing_overlap,"Earlier Rosemount, remote and regional manager leads overlap existing rows; no additional verified requisitions established."
+L024;L025;L022;L023,Microsoft,,,existing_overlap,"Earlier Phoenix, APAC communications and senior affairs leads resemble existing records; no confirmed distinct requisition IDs."
+,Microsoft,,,scope_pending,Event readiness role not added without evidence that host-community relationships are its main purpose.
+,Meta,,,unresolved,Earlier public-policy and data-center content manager leads require recoverable individual URLs and identity check before addition.

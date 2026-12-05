@@ -1,0 +1,20 @@
+listing_id,field,new_value,reason
+L002,geography,US,"Meta's official posting lists Rosemount, MN only. The Alberta link came from an unverified LinkedIn post."
+L002,summary,"Official text. Stated team: data center community development. Responsibilities are framed around Meta's public policy priorities (AI, digital safety, privacy, platform governance).",Summary replaced with the official wording captured 4 Dec 2026.
+L002,source_name,Meta careers,Row now rests on the official page.
+L002,source_url,https://www.metacareers.com/profile/job_details/1544779060820466,Row now rests on the official page.
+L035,location,"Chicago, IL; Columbus, OH; Arlington, VA; Seattle, WA",Official page lists four locations; the description bases the role in Chicago or Columbus.
+L035,salary_min_usd,188100,Shown on the official page (Chicago and Columbus range).
+L035,salary_max_usd,254500,Shown on the official page (Chicago and Columbus range).
+L036,source_type,search index,Recorded from a search-engine index of the official page; the page itself could not be opened.
+L036,source_name,Search index of Amazon Jobs,Same reason.
+L038,source_type,search index,Recorded from a search-engine index of the official page; the page itself could not be opened.
+L038,source_name,Search index of Amazon Jobs,Same reason.
+L038,location,Louisa (state not established; from a mirror),Location is ambiguous until the official page is read.
+L039,location,"Austin, TX; Seattle, WA; Arlington, VA",Locations as listed on the official page.
+L039,salary_min_usd,155400,Shown on the official page (Seattle range).
+L039,salary_max_usd,210200,Shown on the official page (Seattle range).
+L043,source_url,https://www.google.com/about/careers/applications/jobs/results/115782257662141126-community-development-manager-google-data-centers,Search parameters removed from the address.
+L043,official_url,https://www.google.com/about/careers/applications/jobs/results/115782257662141126-community-development-manager-google-data-centers,Search parameters removed from the address.
+L042,source_name,Amazon Jobs,Source name made consistent with the other Amazon rows.
+L043,source_name,Google careers,Source name made consistent with the other Google rows.
