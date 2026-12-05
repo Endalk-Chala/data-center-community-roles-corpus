@@ -58,3 +58,8 @@
   `data/structured/postings.csv` (one row per posting, typed variables), `data/structured/term_flags.csv` (keyword counts from `docs/term_dictionary.csv`), `data/structured/segments_index.csv` (one row per paragraph or list item, without text). The private archive adds `captures/segments.csv` (with text) and `captures/postings_structured.json`.
 - Correction to the v0.7 status line: 23 captured postings have a posting date from the employer's own job board, not 36 records. Dates on other records come from the earlier collection and are not confirmed.
 - No change to `listings.csv`.
+
+## Unreleased (2026-12-05)
+- Added `docs/codebook_v02_draft.md`, a draft codebook for review. It moves coding of duties and qualifications to the segment level and sorts duties into communication and reputation functions and community-directed functions. Not yet piloted; `docs/codebook.md` (v0.1) remains the codebook of record until the pilot is done.
+- Added `data/structured/posting_coding_sheet_v02.csv`, a blank posting-level coding sheet for the draft codebook. The segment-level coding sheet contains posting text and is kept in the private archive.
+- Added license files: CC BY 4.0 for data and documentation, MIT for scripts.
