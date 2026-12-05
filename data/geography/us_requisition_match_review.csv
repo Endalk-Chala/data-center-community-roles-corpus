@@ -1,0 +1,5 @@
+listing_id,candidate_job_id,source_url,match_status
+L010,5452922008,https://job-boards.greenhouse.io/anthropic/jobs/5452922008?gh_src=Lionheart+Ventures+job+board,"Likely match; indexed official source, current live status not established"
+L011,5452699008,https://job-boards.greenhouse.io/anthropic/jobs/5452699008?gh_src=Accel+job+board,"Likely match; indexed official source, current live status not established"
+L017,10541572,https://amazon.jobs/en/jobs/10541572/community-engagement-manager-aws-incommunities,"Likely match by title, location, compensation; official page opened"
+L008,5391983008,https://job-boards.greenhouse.io/anthropic/jobs/5391983008,Possible duplicate of L009; keep both raw records but exclude L008 from unique-role counts pending resolution
