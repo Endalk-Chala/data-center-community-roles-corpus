@@ -1,0 +1,7 @@
+listing_id,org_placement,org_placement_text,role_type,geo_scope,purpose_growth,purpose_risk,purpose_reputation,purpose_trust,purpose_benefit,purpose_license,purpose_accountability,slo_acceptance,slo_trust,slo_fair_process,absent_disclosure,absent_accountability,absent_decision_rights,coder_notes,coder
+L003,infrastructure_operations,data center community development team,mixed,state_or_region,1,1,0,0,1,0,0,0,0,0,1,1,1,,"Claude (AI), pilot"
+L009,public_policy_government_affairs,Public Policy team,mixed,state_or_region,0,1,0,1,1,0,0,0,1,1,0,1,0,"growth uncertain; disclosure coded present on the power, water and land use item; decision rights coded present on the community input item","Claude (AI), pilot"
+L042,infrastructure_operations,"AWS InCommunities, AWS Infrastructure",mixed,state_or_region,1,1,1,0,1,0,0,0,0,0,1,1,1,,"Claude (AI), pilot"
+L018,infrastructure_operations,Community Development and Engagement team; AI and Infrastructure,mixed,state_or_region,1,0,0,1,1,1,0,0,0,0,1,1,1,slo_acceptance left 0 because only the term is used,"Claude (AI), pilot"
+L024,corporate_affairs,Corporate Affairs; Corporate Social Responsibility,manager,state_or_region,0,1,0,1,1,1,1,0,1,1,0,1,1,accountability is claimed but no mechanism for the community is described; disclosure uncertain,"Claude (AI), pilot"
+L016,infrastructure_operations,Compute team; Scaling department,mixed,state_or_region,0,1,1,1,1,0,0,1,1,0,1,1,0,"acceptance coded on ""reduce risk of opposition""","Claude (AI), pilot"
