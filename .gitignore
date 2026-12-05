@@ -5,3 +5,4 @@ captures/segments.csv
 captures/postings_structured.json
 __pycache__/
 .DS_Store
+captures/segment_coding_sheet.csv
