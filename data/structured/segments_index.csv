@@ -1,0 +1,871 @@
+segment_id,listing_id,company,section,position_in_section,is_subheading,n_words,text_sha1
+L002-001,L002,Meta,about,1,no,53,abaa8749a97b
+L002-002,L002,Meta,about,2,no,66,35d0efde3419
+L002-003,L002,Meta,responsibilities,1,no,26,efe5a4dbed12
+L002-004,L002,Meta,responsibilities,2,no,26,bede5799eab0
+L002-005,L002,Meta,responsibilities,3,no,18,b0770c8663cf
+L002-006,L002,Meta,responsibilities,4,no,21,68f11e56a49b
+L002-007,L002,Meta,responsibilities,5,no,24,06b9c561c225
+L002-008,L002,Meta,responsibilities,6,no,22,dfb1b190c1a6
+L002-009,L002,Meta,responsibilities,7,no,24,cd813d84ad1c
+L002-010,L002,Meta,responsibilities,8,no,19,eddcb536ddcd
+L002-011,L002,Meta,responsibilities,9,no,15,7b812a1947cf
+L002-012,L002,Meta,responsibilities,10,no,17,3f2f9cd5136b
+L002-013,L002,Meta,minimum_qualifications,1,no,15,86e5ab1044e4
+L002-014,L002,Meta,minimum_qualifications,2,no,14,196008c98e93
+L002-015,L002,Meta,minimum_qualifications,3,no,16,f8b9a8125adc
+L002-016,L002,Meta,minimum_qualifications,4,no,19,83488038cd1c
+L002-017,L002,Meta,minimum_qualifications,5,no,14,f613315c8c91
+L002-018,L002,Meta,preferred_qualifications,1,no,18,7329717dfacc
+L002-019,L002,Meta,preferred_qualifications,2,no,18,2aa8b0d5d3b2
+L002-020,L002,Meta,preferred_qualifications,3,no,17,b87ace7f0a61
+L002-021,L002,Meta,preferred_qualifications,4,no,3,755089b3ba92
+L002-022,L002,Meta,preferred_qualifications,5,no,3,276243375c61
+L002-023,L002,Meta,preferred_qualifications,6,no,9,dc6cc14f8b14
+L003-001,L003,Meta,about,1,no,53,abaa8749a97b
+L003-002,L003,Meta,about,2,no,66,35d0efde3419
+L003-003,L003,Meta,responsibilities,1,no,13,2a35b405ef92
+L003-004,L003,Meta,responsibilities,2,no,14,34db53826ff4
+L003-005,L003,Meta,responsibilities,3,no,22,0c8a72f2acad
+L003-006,L003,Meta,responsibilities,4,no,10,20efbd57d8fa
+L003-007,L003,Meta,responsibilities,5,no,16,af0572a7a8da
+L003-008,L003,Meta,responsibilities,6,no,18,e9574476d71b
+L003-009,L003,Meta,responsibilities,7,no,12,9f601485265f
+L003-010,L003,Meta,responsibilities,8,no,12,8bd24310f418
+L003-011,L003,Meta,responsibilities,9,no,11,0771d1dc358f
+L003-012,L003,Meta,responsibilities,10,no,10,6428745c2237
+L003-013,L003,Meta,responsibilities,11,no,9,cba0af9f2676
+L003-014,L003,Meta,minimum_qualifications,1,no,18,f5d55ec034d0
+L003-015,L003,Meta,minimum_qualifications,2,no,14,1ce9bb6e6e4b
+L003-016,L003,Meta,minimum_qualifications,3,no,10,76e6a2ad699d
+L003-017,L003,Meta,minimum_qualifications,4,no,9,54d668f9300f
+L003-018,L003,Meta,minimum_qualifications,5,no,22,cf0a0429bcc6
+L003-019,L003,Meta,minimum_qualifications,6,no,14,77c8d7b35444
+L003-020,L003,Meta,minimum_qualifications,7,no,21,f87bd34b874c
+L003-021,L003,Meta,preferred_qualifications,1,no,18,7329717dfacc
+L003-022,L003,Meta,preferred_qualifications,2,no,18,2aa8b0d5d3b2
+L003-023,L003,Meta,preferred_qualifications,3,no,17,b87ace7f0a61
+L003-024,L003,Meta,preferred_qualifications,4,no,3,755089b3ba92
+L003-025,L003,Meta,preferred_qualifications,5,no,3,276243375c61
+L003-026,L003,Meta,preferred_qualifications,6,no,9,dc6cc14f8b14
+L004-001,L004,Meta,about,1,no,56,28068a54d26f
+L004-002,L004,Meta,about,2,no,67,c9864751d275
+L004-003,L004,Meta,responsibilities,1,no,13,2a35b405ef92
+L004-004,L004,Meta,responsibilities,2,no,16,8bcc1b4acac2
+L004-005,L004,Meta,responsibilities,3,no,22,af10cb8ac659
+L004-006,L004,Meta,responsibilities,4,no,10,20efbd57d8fa
+L004-007,L004,Meta,responsibilities,5,no,16,af0572a7a8da
+L004-008,L004,Meta,responsibilities,6,no,19,bb48ca880694
+L004-009,L004,Meta,responsibilities,7,no,12,9f601485265f
+L004-010,L004,Meta,responsibilities,8,no,12,8bd24310f418
+L004-011,L004,Meta,responsibilities,9,no,11,0771d1dc358f
+L004-012,L004,Meta,responsibilities,10,no,10,6428745c2237
+L004-013,L004,Meta,responsibilities,11,no,9,cba0af9f2676
+L004-014,L004,Meta,minimum_qualifications,1,no,18,4516f7dd3ca5
+L004-015,L004,Meta,minimum_qualifications,2,no,14,1ce9bb6e6e4b
+L004-016,L004,Meta,minimum_qualifications,3,no,10,ba98d2c5a7f5
+L004-017,L004,Meta,minimum_qualifications,4,no,9,54d668f9300f
+L004-018,L004,Meta,minimum_qualifications,5,no,18,6641cb6e857a
+L004-019,L004,Meta,minimum_qualifications,6,no,14,77c8d7b35444
+L004-020,L004,Meta,minimum_qualifications,7,no,15,8862f081d3fc
+L004-021,L004,Meta,preferred_qualifications,1,no,17,b87ace7f0a61
+L004-022,L004,Meta,preferred_qualifications,2,no,18,2aa8b0d5d3b2
+L004-023,L004,Meta,preferred_qualifications,3,no,18,7329717dfacc
+L004-024,L004,Meta,preferred_qualifications,4,no,9,dc6cc14f8b14
+L004-025,L004,Meta,preferred_qualifications,5,no,3,276243375c61
+L004-026,L004,Meta,preferred_qualifications,6,no,3,755089b3ba92
+L005-001,L005,Meta,about,1,no,53,e9c0ffdd8b65
+L005-002,L005,Meta,about,2,no,96,bf43bdfbe3e1
+L005-003,L005,Meta,responsibilities,1,no,13,2a35b405ef92
+L005-004,L005,Meta,responsibilities,2,no,14,34db53826ff4
+L005-005,L005,Meta,responsibilities,3,no,22,0c8a72f2acad
+L005-006,L005,Meta,responsibilities,4,no,10,20efbd57d8fa
+L005-007,L005,Meta,responsibilities,5,no,16,af0572a7a8da
+L005-008,L005,Meta,responsibilities,6,no,18,e9574476d71b
+L005-009,L005,Meta,responsibilities,7,no,12,9f601485265f
+L005-010,L005,Meta,responsibilities,8,no,12,8bd24310f418
+L005-011,L005,Meta,responsibilities,9,no,11,0771d1dc358f
+L005-012,L005,Meta,responsibilities,10,no,10,6428745c2237
+L005-013,L005,Meta,responsibilities,11,no,9,cba0af9f2676
+L005-014,L005,Meta,minimum_qualifications,1,no,15,1a9206f90573
+L005-015,L005,Meta,minimum_qualifications,2,no,14,196008c98e93
+L005-016,L005,Meta,minimum_qualifications,3,no,18,8b243136cab9
+L005-017,L005,Meta,minimum_qualifications,4,no,12,cccbd5b36a6f
+L005-018,L005,Meta,minimum_qualifications,5,no,17,0c0533506873
+L005-019,L005,Meta,preferred_qualifications,1,no,9,dc6cc14f8b14
+L005-020,L005,Meta,preferred_qualifications,2,no,18,7329717dfacc
+L005-021,L005,Meta,preferred_qualifications,3,no,18,2aa8b0d5d3b2
+L005-022,L005,Meta,preferred_qualifications,4,no,17,b87ace7f0a61
+L005-023,L005,Meta,preferred_qualifications,5,no,3,755089b3ba92
+L005-024,L005,Meta,preferred_qualifications,6,no,3,276243375c61
+L009-001,L009,Anthropic,about,1,no,47,9755f398a29f
+L009-002,L009,Anthropic,about,2,no,82,7026027d7721
+L009-003,L009,Anthropic,about,3,no,94,3e598864cbcb
+L009-004,L009,Anthropic,about,4,no,21,2254a78a8a69
+L009-005,L009,Anthropic,responsibilities,1,no,31,d8d7bcf7275e
+L009-006,L009,Anthropic,responsibilities,2,no,20,b426a6fc78de
+L009-007,L009,Anthropic,responsibilities,3,no,22,c61f7e244eb9
+L009-008,L009,Anthropic,responsibilities,4,no,14,6b0ff753bf98
+L009-009,L009,Anthropic,responsibilities,5,no,22,8ab8f41ed451
+L009-010,L009,Anthropic,responsibilities,6,no,26,499a6acfe66e
+L009-011,L009,Anthropic,responsibilities,7,no,11,d282819e005e
+L009-012,L009,Anthropic,responsibilities,8,no,17,60a9377f45b6
+L009-013,L009,Anthropic,responsibilities,9,no,24,b67334f38d34
+L009-014,L009,Anthropic,responsibilities,10,no,15,9c250e349afe
+L009-015,L009,Anthropic,minimum_qualifications,1,no,19,6e861e9ac17f
+L009-016,L009,Anthropic,minimum_qualifications,2,no,40,b02f5d273ef6
+L009-017,L009,Anthropic,minimum_qualifications,3,no,22,8c217b7dc892
+L009-018,L009,Anthropic,minimum_qualifications,4,no,16,ac0711f0e46f
+L009-019,L009,Anthropic,minimum_qualifications,5,no,29,65ccd6e243fc
+L009-020,L009,Anthropic,minimum_qualifications,6,no,29,75c62529cd06
+L009-021,L009,Anthropic,minimum_qualifications,7,no,12,01ef5006e9c4
+L009-022,L009,Anthropic,preferred_qualifications,1,no,22,3924bac517b0
+L009-023,L009,Anthropic,preferred_qualifications,2,no,14,9145e86bdbd8
+L009-024,L009,Anthropic,preferred_qualifications,3,no,6,2662f112727c
+L009-025,L009,Anthropic,preferred_qualifications,4,no,15,934b0477fcf6
+L009-026,L009,Anthropic,preferred_qualifications,5,no,14,4155ec8418fb
+L009-027,L009,Anthropic,preferred_qualifications,6,no,16,9047a93372c6
+L012-001,L012,Anthropic,about,1,no,47,9755f398a29f
+L012-002,L012,Anthropic,about,2,no,83,d701bd9dc195
+L012-003,L012,Anthropic,about,3,no,94,3e598864cbcb
+L012-004,L012,Anthropic,about,4,no,26,c70fd066392c
+L012-005,L012,Anthropic,responsibilities,1,no,55,fe93d875f247
+L012-006,L012,Anthropic,responsibilities,2,no,30,4da23e87a130
+L012-007,L012,Anthropic,responsibilities,3,no,20,b426a6fc78de
+L012-008,L012,Anthropic,responsibilities,4,no,22,c61f7e244eb9
+L012-009,L012,Anthropic,responsibilities,5,no,14,6b0ff753bf98
+L012-010,L012,Anthropic,responsibilities,6,no,22,8ab8f41ed451
+L012-011,L012,Anthropic,responsibilities,7,no,26,499a6acfe66e
+L012-012,L012,Anthropic,responsibilities,8,no,11,d282819e005e
+L012-013,L012,Anthropic,responsibilities,9,no,17,60a9377f45b6
+L012-014,L012,Anthropic,responsibilities,10,no,46,e6d34f7133ff
+L012-015,L012,Anthropic,responsibilities,11,no,15,9c250e349afe
+L012-016,L012,Anthropic,minimum_qualifications,1,no,19,549383546162
+L012-017,L012,Anthropic,minimum_qualifications,2,no,42,e245675e8a06
+L012-018,L012,Anthropic,minimum_qualifications,3,no,22,8c217b7dc892
+L012-019,L012,Anthropic,minimum_qualifications,4,no,17,7ca361adc654
+L012-020,L012,Anthropic,minimum_qualifications,5,no,29,65ccd6e243fc
+L012-021,L012,Anthropic,minimum_qualifications,6,no,29,75c62529cd06
+L012-022,L012,Anthropic,minimum_qualifications,7,no,24,08e40b8cbb56
+L012-023,L012,Anthropic,preferred_qualifications,1,no,22,3924bac517b0
+L012-024,L012,Anthropic,preferred_qualifications,2,no,30,a4263b4ef24b
+L012-025,L012,Anthropic,preferred_qualifications,3,no,6,2662f112727c
+L012-026,L012,Anthropic,preferred_qualifications,4,no,15,934b0477fcf6
+L012-027,L012,Anthropic,preferred_qualifications,5,no,14,4155ec8418fb
+L012-028,L012,Anthropic,preferred_qualifications,6,no,28,669876adcc79
+L012-029,L012,Anthropic,preferred_qualifications,7,no,16,9047a93372c6
+L013-001,L013,Anthropic,about,1,no,47,9755f398a29f
+L013-002,L013,Anthropic,about,2,no,83,3573a314ee9f
+L013-003,L013,Anthropic,about,3,no,94,3e598864cbcb
+L013-004,L013,Anthropic,about,4,no,22,509339d3a0c4
+L013-005,L013,Anthropic,responsibilities,1,no,50,1ead5f621843
+L013-006,L013,Anthropic,responsibilities,2,no,20,b426a6fc78de
+L013-007,L013,Anthropic,responsibilities,3,no,22,c61f7e244eb9
+L013-008,L013,Anthropic,responsibilities,4,no,14,6b0ff753bf98
+L013-009,L013,Anthropic,responsibilities,5,no,22,8ab8f41ed451
+L013-010,L013,Anthropic,responsibilities,6,no,26,499a6acfe66e
+L013-011,L013,Anthropic,responsibilities,7,no,11,d282819e005e
+L013-012,L013,Anthropic,responsibilities,8,no,17,60a9377f45b6
+L013-013,L013,Anthropic,responsibilities,9,no,38,ee8e0e21394a
+L013-014,L013,Anthropic,responsibilities,10,no,15,9c250e349afe
+L013-015,L013,Anthropic,minimum_qualifications,1,no,19,549383546162
+L013-016,L013,Anthropic,minimum_qualifications,2,no,42,e245675e8a06
+L013-017,L013,Anthropic,minimum_qualifications,3,no,22,8c217b7dc892
+L013-018,L013,Anthropic,minimum_qualifications,4,no,17,7ca361adc654
+L013-019,L013,Anthropic,minimum_qualifications,5,no,29,65ccd6e243fc
+L013-020,L013,Anthropic,minimum_qualifications,6,no,29,75c62529cd06
+L013-021,L013,Anthropic,minimum_qualifications,7,no,21,a17455edbf12
+L013-022,L013,Anthropic,preferred_qualifications,1,no,22,3924bac517b0
+L013-023,L013,Anthropic,preferred_qualifications,2,no,25,e6e1d1ce7555
+L013-024,L013,Anthropic,preferred_qualifications,3,no,6,2662f112727c
+L013-025,L013,Anthropic,preferred_qualifications,4,no,15,934b0477fcf6
+L013-026,L013,Anthropic,preferred_qualifications,5,no,14,4155ec8418fb
+L013-027,L013,Anthropic,preferred_qualifications,6,no,16,9047a93372c6
+L014-001,L014,Anthropic,about,1,no,47,9755f398a29f
+L014-002,L014,Anthropic,about,2,no,81,9db10152968e
+L014-003,L014,Anthropic,about,3,no,94,3e598864cbcb
+L014-004,L014,Anthropic,about,4,no,20,66c8172bea4f
+L014-005,L014,Anthropic,responsibilities,1,no,48,0044b28acdfe
+L014-006,L014,Anthropic,responsibilities,2,no,20,b426a6fc78de
+L014-007,L014,Anthropic,responsibilities,3,no,22,c61f7e244eb9
+L014-008,L014,Anthropic,responsibilities,4,no,14,6b0ff753bf98
+L014-009,L014,Anthropic,responsibilities,5,no,22,8ab8f41ed451
+L014-010,L014,Anthropic,responsibilities,6,no,26,499a6acfe66e
+L014-011,L014,Anthropic,responsibilities,7,no,11,d282819e005e
+L014-012,L014,Anthropic,responsibilities,8,no,17,60a9377f45b6
+L014-013,L014,Anthropic,responsibilities,9,no,39,5f67cfb56779
+L014-014,L014,Anthropic,responsibilities,10,no,15,9c250e349afe
+L014-015,L014,Anthropic,minimum_qualifications,1,no,19,549383546162
+L014-016,L014,Anthropic,minimum_qualifications,2,no,42,b85da948e5ab
+L014-017,L014,Anthropic,minimum_qualifications,3,no,22,8c217b7dc892
+L014-018,L014,Anthropic,minimum_qualifications,4,no,17,7ca361adc654
+L014-019,L014,Anthropic,minimum_qualifications,5,no,29,65ccd6e243fc
+L014-020,L014,Anthropic,minimum_qualifications,6,no,29,75c62529cd06
+L014-021,L014,Anthropic,minimum_qualifications,7,no,16,ea9c89f3deb5
+L014-022,L014,Anthropic,preferred_qualifications,1,no,22,3924bac517b0
+L014-023,L014,Anthropic,preferred_qualifications,2,no,21,4c1f4e02dbb1
+L014-024,L014,Anthropic,preferred_qualifications,3,no,21,d88a3f41a6ec
+L014-025,L014,Anthropic,preferred_qualifications,4,no,6,2662f112727c
+L014-026,L014,Anthropic,preferred_qualifications,5,no,15,934b0477fcf6
+L014-027,L014,Anthropic,preferred_qualifications,6,no,14,4155ec8418fb
+L014-028,L014,Anthropic,preferred_qualifications,7,no,15,d86f9fa401e5
+L014-029,L014,Anthropic,preferred_qualifications,8,no,16,9047a93372c6
+L015-001,L015,Anthropic,about,1,no,47,9755f398a29f
+L015-002,L015,Anthropic,about,2,no,81,5693a2dd3ee2
+L015-003,L015,Anthropic,about,3,no,94,3e598864cbcb
+L015-004,L015,Anthropic,about,4,no,20,f6cb224e1631
+L015-005,L015,Anthropic,responsibilities,1,no,46,b48f32203f86
+L015-006,L015,Anthropic,responsibilities,2,no,20,b426a6fc78de
+L015-007,L015,Anthropic,responsibilities,3,no,22,c61f7e244eb9
+L015-008,L015,Anthropic,responsibilities,4,no,14,6b0ff753bf98
+L015-009,L015,Anthropic,responsibilities,5,no,22,8ab8f41ed451
+L015-010,L015,Anthropic,responsibilities,6,no,26,499a6acfe66e
+L015-011,L015,Anthropic,responsibilities,7,no,11,d282819e005e
+L015-012,L015,Anthropic,responsibilities,8,no,17,60a9377f45b6
+L015-013,L015,Anthropic,responsibilities,9,no,38,ee8e0e21394a
+L015-014,L015,Anthropic,responsibilities,10,no,15,9c250e349afe
+L015-015,L015,Anthropic,minimum_qualifications,1,no,19,549383546162
+L015-016,L015,Anthropic,minimum_qualifications,2,no,43,f25bdf6b8121
+L015-017,L015,Anthropic,minimum_qualifications,3,no,22,8c217b7dc892
+L015-018,L015,Anthropic,minimum_qualifications,4,no,17,7ca361adc654
+L015-019,L015,Anthropic,minimum_qualifications,5,no,29,65ccd6e243fc
+L015-020,L015,Anthropic,minimum_qualifications,6,no,29,75c62529cd06
+L015-021,L015,Anthropic,minimum_qualifications,7,no,15,be851bc8606d
+L015-022,L015,Anthropic,preferred_qualifications,1,no,22,3924bac517b0
+L015-023,L015,Anthropic,preferred_qualifications,2,no,24,4ed516336757
+L015-024,L015,Anthropic,preferred_qualifications,3,no,6,2662f112727c
+L015-025,L015,Anthropic,preferred_qualifications,4,no,15,934b0477fcf6
+L015-026,L015,Anthropic,preferred_qualifications,5,no,14,4155ec8418fb
+L015-027,L015,Anthropic,preferred_qualifications,6,no,16,9047a93372c6
+L016-001,L016,OpenAI,about,1,no,60,49b4b90d3d9d
+L016-002,L016,OpenAI,responsibilities,1,no,12,0d0f60075b62
+L016-003,L016,OpenAI,responsibilities,2,no,11,2b1acf49ec11
+L016-004,L016,OpenAI,responsibilities,3,no,9,b4ffe838a2fb
+L016-005,L016,OpenAI,responsibilities,4,no,12,6156ab13f5e3
+L016-006,L016,OpenAI,responsibilities,5,no,12,5d749349cfbc
+L016-007,L016,OpenAI,responsibilities,6,no,13,ff0cd15a888d
+L016-008,L016,OpenAI,responsibilities,7,no,10,83a2806e0bd9
+L016-009,L016,OpenAI,responsibilities,8,no,10,181353a243f4
+L016-010,L016,OpenAI,minimum_qualifications,1,no,10,bec667d82774
+L016-011,L016,OpenAI,minimum_qualifications,2,no,13,ac60bcb68986
+L016-012,L016,OpenAI,minimum_qualifications,3,no,6,92f4809b47e1
+L016-013,L016,OpenAI,minimum_qualifications,4,no,8,1d547442fd4a
+L016-014,L016,OpenAI,minimum_qualifications,5,no,11,992fa1a9d656
+L016-015,L016,OpenAI,minimum_qualifications,6,no,12,6f605cc631d2
+L017-001,L017,Amazon (AWS),about,1,no,55,fccd998840c9
+L017-002,L017,Amazon (AWS),about,2,yes,7,ccfd62296c31
+L017-003,L017,Amazon (AWS),about,3,no,108,7c1abe0fb521
+L017-004,L017,Amazon (AWS),responsibilities,1,no,16,5bbcc181e26f
+L017-005,L017,Amazon (AWS),responsibilities,2,no,8,f4357f8757c3
+L017-006,L017,Amazon (AWS),responsibilities,3,no,25,589c559e62bc
+L017-007,L017,Amazon (AWS),responsibilities,4,no,33,de50436f2eae
+L017-008,L017,Amazon (AWS),responsibilities,5,no,29,602a9d041f6b
+L017-009,L017,Amazon (AWS),responsibilities,6,no,33,0e851952bb4e
+L017-010,L017,Amazon (AWS),responsibilities,7,no,27,10b23db9c6e2
+L017-011,L017,Amazon (AWS),responsibilities,8,no,23,ba3a8eb2aec0
+L017-012,L017,Amazon (AWS),responsibilities,9,no,19,3ba6425ff86b
+L017-013,L017,Amazon (AWS),minimum_qualifications,1,no,8,cb35a6d02481
+L017-014,L017,Amazon (AWS),minimum_qualifications,2,no,17,d5fe62c504e8
+L017-015,L017,Amazon (AWS),minimum_qualifications,3,no,12,02d37a4483e4
+L017-016,L017,Amazon (AWS),preferred_qualifications,1,no,15,c040ca00bd18
+L017-017,L017,Amazon (AWS),preferred_qualifications,2,no,17,6a4ce9a367f7
+L017-018,L017,Amazon (AWS),preferred_qualifications,3,no,29,b16b8bdb2ba4
+L018-001,L018,Google,about,1,no,92,a8f1087fde9c
+L018-002,L018,Google,about,2,no,134,6e9c33aee34c
+L018-003,L018,Google,about,3,no,43,bd64597212a2
+L018-004,L018,Google,about,4,no,75,b29b634d6d29
+L018-005,L018,Google,responsibilities,1,no,33,d7470bd56d18
+L018-006,L018,Google,responsibilities,2,no,35,30b9eddcf84a
+L018-007,L018,Google,responsibilities,3,no,36,53f1a83b50ec
+L018-008,L018,Google,responsibilities,4,no,29,0e4f706a593e
+L018-009,L018,Google,minimum_qualifications,1,no,6,e9f653bd380e
+L018-010,L018,Google,minimum_qualifications,2,no,9,d96ae7414484
+L018-011,L018,Google,minimum_qualifications,3,no,22,37de5dc867a3
+L018-012,L018,Google,minimum_qualifications,4,no,14,20d68a4bb891
+L018-013,L018,Google,preferred_qualifications,1,no,15,7c110ff3af15
+L018-014,L018,Google,preferred_qualifications,2,no,9,87553df4d294
+L020-001,L020,Anthropic,about,1,no,47,9755f398a29f
+L020-002,L020,Anthropic,about,2,no,106,7d05ede92b7c
+L020-003,L020,Anthropic,about,3,no,94,3e598864cbcb
+L020-004,L020,Anthropic,about,4,no,49,229870317291
+L020-005,L020,Anthropic,responsibilities,1,no,37,eb4fe12ce5b8
+L020-006,L020,Anthropic,responsibilities,2,no,30,fdd582e07010
+L020-007,L020,Anthropic,responsibilities,3,no,25,9e38b9782fa6
+L020-008,L020,Anthropic,responsibilities,4,no,20,b426a6fc78de
+L020-009,L020,Anthropic,responsibilities,5,no,22,c61f7e244eb9
+L020-010,L020,Anthropic,responsibilities,6,no,14,6b0ff753bf98
+L020-011,L020,Anthropic,responsibilities,7,no,24,cfb40dcc6798
+L020-012,L020,Anthropic,responsibilities,8,no,26,499a6acfe66e
+L020-013,L020,Anthropic,responsibilities,9,no,19,4719afb11df7
+L020-014,L020,Anthropic,responsibilities,10,no,24,cb143de834bf
+L020-015,L020,Anthropic,responsibilities,11,no,24,b67334f38d34
+L020-016,L020,Anthropic,responsibilities,12,no,19,ba0287e61aeb
+L020-017,L020,Anthropic,minimum_qualifications,1,no,20,3b32f6a109e4
+L020-018,L020,Anthropic,minimum_qualifications,2,no,27,0cc50490fcd1
+L020-019,L020,Anthropic,minimum_qualifications,3,no,22,8c217b7dc892
+L020-020,L020,Anthropic,minimum_qualifications,4,no,17,7ca361adc654
+L020-021,L020,Anthropic,minimum_qualifications,5,no,29,65ccd6e243fc
+L020-022,L020,Anthropic,minimum_qualifications,6,no,29,75c62529cd06
+L020-023,L020,Anthropic,minimum_qualifications,7,no,48,9db020aa245f
+L020-024,L020,Anthropic,preferred_qualifications,1,no,21,c0d324640eab
+L020-025,L020,Anthropic,preferred_qualifications,2,no,19,259cd040a284
+L020-026,L020,Anthropic,preferred_qualifications,3,no,15,601df15cb130
+L020-027,L020,Anthropic,preferred_qualifications,4,no,15,8d337e50b721
+L020-028,L020,Anthropic,preferred_qualifications,5,no,6,2662f112727c
+L020-029,L020,Anthropic,preferred_qualifications,6,no,15,934b0477fcf6
+L020-030,L020,Anthropic,preferred_qualifications,7,no,14,4155ec8418fb
+L020-031,L020,Anthropic,preferred_qualifications,8,no,23,6d1cc53c3024
+L020-032,L020,Anthropic,preferred_qualifications,9,no,16,9047a93372c6
+L021-001,L021,Anthropic,about,1,no,47,9755f398a29f
+L021-002,L021,Anthropic,about,2,no,84,d8b821195b75
+L021-003,L021,Anthropic,about,3,no,94,7299e4860cca
+L021-004,L021,Anthropic,about,4,no,33,bcdd0996927c
+L021-005,L021,Anthropic,responsibilities,1,no,33,171e51e1fb35
+L021-006,L021,Anthropic,responsibilities,2,no,20,b426a6fc78de
+L021-007,L021,Anthropic,responsibilities,3,no,22,c61f7e244eb9
+L021-008,L021,Anthropic,responsibilities,4,no,14,6b0ff753bf98
+L021-009,L021,Anthropic,responsibilities,5,no,22,8ab8f41ed451
+L021-010,L021,Anthropic,responsibilities,6,no,26,499a6acfe66e
+L021-011,L021,Anthropic,responsibilities,7,no,11,d282819e005e
+L021-012,L021,Anthropic,responsibilities,8,no,19,64f5362ed648
+L021-013,L021,Anthropic,responsibilities,9,no,24,b67334f38d34
+L021-014,L021,Anthropic,responsibilities,10,no,15,9c250e349afe
+L021-015,L021,Anthropic,minimum_qualifications,1,no,20,20b20a38743c
+L021-016,L021,Anthropic,minimum_qualifications,2,no,13,5cabc91e2cc8
+L021-017,L021,Anthropic,minimum_qualifications,3,no,42,3cfa4bb38817
+L021-018,L021,Anthropic,minimum_qualifications,4,no,22,8c217b7dc892
+L021-019,L021,Anthropic,minimum_qualifications,5,no,17,7ca361adc654
+L021-020,L021,Anthropic,minimum_qualifications,6,no,29,65ccd6e243fc
+L021-021,L021,Anthropic,minimum_qualifications,7,no,29,75c62529cd06
+L021-022,L021,Anthropic,minimum_qualifications,8,no,16,964a1aebba22
+L021-023,L021,Anthropic,preferred_qualifications,1,no,22,5a9c5c15ab41
+L021-024,L021,Anthropic,preferred_qualifications,2,no,15,0c8992589a05
+L021-025,L021,Anthropic,preferred_qualifications,3,no,6,2662f112727c
+L021-026,L021,Anthropic,preferred_qualifications,4,no,15,ce0f19ab34c9
+L021-027,L021,Anthropic,preferred_qualifications,5,no,14,4155ec8418fb
+L021-028,L021,Anthropic,preferred_qualifications,6,no,16,9047a93372c6
+L024-001,L024,Microsoft,about,1,no,70,164220719b04
+L024-002,L024,Microsoft,about,2,no,75,7b79654d9d6c
+L024-003,L024,Microsoft,about,3,no,62,4926e4859195
+L024-004,L024,Microsoft,about,4,yes,5,73b15a4eb2f0
+L024-005,L024,Microsoft,about,5,no,18,6ad80ab25acf
+L024-006,L024,Microsoft,about,6,no,28,4dbe42b4ba58
+L024-007,L024,Microsoft,about,7,no,31,0b64e75512fd
+L024-008,L024,Microsoft,about,8,no,27,669ddb60367b
+L024-009,L024,Microsoft,about,9,no,24,b53e310f5b06
+L024-010,L024,Microsoft,about,10,no,22,5e106cf74c7a
+L024-011,L024,Microsoft,responsibilities,1,yes,5,de8a7b2e2c41
+L024-012,L024,Microsoft,responsibilities,2,no,31,21c9ff3b234d
+L024-013,L024,Microsoft,responsibilities,3,no,26,f8a31ee64848
+L024-014,L024,Microsoft,responsibilities,4,no,25,61ac40c410d1
+L024-015,L024,Microsoft,responsibilities,5,no,21,4d1b7e8350db
+L024-016,L024,Microsoft,responsibilities,6,no,25,5efc47b8591d
+L024-017,L024,Microsoft,responsibilities,7,yes,5,6160d114798d
+L024-018,L024,Microsoft,responsibilities,8,no,28,988ce30b4e33
+L024-019,L024,Microsoft,responsibilities,9,no,29,0f0e934cacdb
+L024-020,L024,Microsoft,responsibilities,10,no,23,65f12c280a5e
+L024-021,L024,Microsoft,responsibilities,11,no,27,5f8c7dc4647c
+L024-022,L024,Microsoft,responsibilities,12,no,19,3cb7f183ad76
+L024-023,L024,Microsoft,responsibilities,13,yes,5,168d9f5980c7
+L024-024,L024,Microsoft,responsibilities,14,no,26,4d3e38ba4abb
+L024-025,L024,Microsoft,responsibilities,15,no,21,f19c17064bb8
+L024-026,L024,Microsoft,responsibilities,16,no,28,3c5dc690d6c9
+L024-027,L024,Microsoft,responsibilities,17,no,23,50f4f50da1ef
+L024-028,L024,Microsoft,responsibilities,18,no,21,831b2aea9736
+L024-029,L024,Microsoft,responsibilities,19,yes,4,242d0e918b46
+L024-030,L024,Microsoft,responsibilities,20,no,14,d0c39bc85eb7
+L024-031,L024,Microsoft,responsibilities,21,no,23,64894a09d0db
+L024-032,L024,Microsoft,responsibilities,22,no,17,b287cc292255
+L024-033,L024,Microsoft,responsibilities,23,no,22,f297aa644f04
+L024-034,L024,Microsoft,responsibilities,24,no,20,0ebaf9e020e7
+L024-035,L024,Microsoft,minimum_qualifications,1,no,24,f22ed53ef208
+L024-036,L024,Microsoft,minimum_qualifications,2,no,25,fb2a357331d8
+L024-037,L024,Microsoft,minimum_qualifications,3,no,3,ba10b4a2c8f5
+L024-038,L024,Microsoft,minimum_qualifications,4,no,25,968d5447f834
+L024-039,L024,Microsoft,minimum_qualifications,5,no,25,0cabca7390f3
+L024-040,L024,Microsoft,minimum_qualifications,6,no,18,fe038a2d6858
+L024-041,L024,Microsoft,preferred_qualifications,1,no,24,ce938506b22e
+L024-042,L024,Microsoft,preferred_qualifications,2,no,25,156f3636ee67
+L024-043,L024,Microsoft,preferred_qualifications,3,no,3,ba10b4a2c8f5
+L028-001,L028,Oracle,about,1,no,48,7949bbe0ec7c
+L028-002,L028,Oracle,about,2,no,48,112a08b78868
+L028-003,L028,Oracle,about,3,no,57,67e000658fce
+L028-004,L028,Oracle,about,4,no,16,327cb96fd049
+L028-005,L028,Oracle,responsibilities,1,no,24,cb2b176dec70
+L028-006,L028,Oracle,responsibilities,2,no,17,a24533dda95a
+L028-007,L028,Oracle,responsibilities,3,no,17,75310732d67d
+L028-008,L028,Oracle,responsibilities,4,no,21,975ae9a46fad
+L028-009,L028,Oracle,responsibilities,5,no,19,1db510bcfbc5
+L028-010,L028,Oracle,responsibilities,6,no,20,010cea5a8c49
+L028-011,L028,Oracle,preferred_qualifications,1,no,20,ae18e4860919
+L028-012,L028,Oracle,preferred_qualifications,2,no,11,794a10a018c2
+L028-013,L028,Oracle,preferred_qualifications,3,no,7,52fdded33edc
+L028-014,L028,Oracle,preferred_qualifications,4,no,12,572112b581de
+L028-015,L028,Oracle,preferred_qualifications,5,no,12,af166ff22042
+L028-016,L028,Oracle,preferred_qualifications,6,no,12,a4fdd5b8cffa
+L029-001,L029,Google,about,1,no,92,a8f1087fde9c
+L029-002,L029,Google,about,2,no,48,cf1b2efeea25
+L029-003,L029,Google,about,3,no,139,9e548da23141
+L029-004,L029,Google,about,4,no,84,dd5384b3c14f
+L029-005,L029,Google,responsibilities,1,no,33,d7470bd56d18
+L029-006,L029,Google,responsibilities,2,no,35,7075add0a0cc
+L029-007,L029,Google,responsibilities,3,no,34,0ef2887ad1da
+L029-008,L029,Google,responsibilities,4,no,29,c5ab00379ca7
+L029-009,L029,Google,minimum_qualifications,1,no,6,e9f653bd380e
+L029-010,L029,Google,minimum_qualifications,2,no,9,d96ae7414484
+L029-011,L029,Google,minimum_qualifications,3,no,22,934e2e227be5
+L029-012,L029,Google,minimum_qualifications,4,no,14,20d68a4bb891
+L029-013,L029,Google,preferred_qualifications,1,no,12,47fd7a34b0c4
+L029-014,L029,Google,preferred_qualifications,2,no,9,87553df4d294
+L033-001,L033,Meta,about,1,no,53,e9c0ffdd8b65
+L033-002,L033,Meta,about,2,no,89,f8b0eedb0f00
+L033-003,L033,Meta,responsibilities,1,no,13,a2eee26ab03d
+L033-004,L033,Meta,responsibilities,2,no,14,e9f13a68be76
+L033-005,L033,Meta,responsibilities,3,no,22,eb1a1e2b6092
+L033-006,L033,Meta,responsibilities,4,no,10,045baf3f5030
+L033-007,L033,Meta,responsibilities,5,no,16,122b710c5c14
+L033-008,L033,Meta,responsibilities,6,no,18,4ba5abf94e46
+L033-009,L033,Meta,responsibilities,7,no,12,47cfda706f7b
+L033-010,L033,Meta,responsibilities,8,no,12,204b6d812532
+L033-011,L033,Meta,responsibilities,9,no,11,88fafa3552ac
+L033-012,L033,Meta,responsibilities,10,no,10,2c66d3709de2
+L033-013,L033,Meta,responsibilities,11,no,9,2982e4f94c88
+L033-014,L033,Meta,minimum_qualifications,1,no,18,4516f7dd3ca5
+L033-015,L033,Meta,minimum_qualifications,2,no,14,1ce9bb6e6e4b
+L033-016,L033,Meta,minimum_qualifications,3,no,10,ba98d2c5a7f5
+L033-017,L033,Meta,minimum_qualifications,4,no,9,54d668f9300f
+L033-018,L033,Meta,minimum_qualifications,5,no,18,6641cb6e857a
+L033-019,L033,Meta,minimum_qualifications,6,no,14,77c8d7b35444
+L033-020,L033,Meta,minimum_qualifications,7,no,15,8862f081d3fc
+L033-021,L033,Meta,preferred_qualifications,1,no,17,b87ace7f0a61
+L033-022,L033,Meta,preferred_qualifications,2,no,18,2aa8b0d5d3b2
+L033-023,L033,Meta,preferred_qualifications,3,no,18,7329717dfacc
+L033-024,L033,Meta,preferred_qualifications,4,no,9,dc6cc14f8b14
+L033-025,L033,Meta,preferred_qualifications,5,no,3,276243375c61
+L033-026,L033,Meta,preferred_qualifications,6,no,3,755089b3ba92
+L034-001,L034,Meta,about,1,no,56,d2d282d69f78
+L034-002,L034,Meta,about,2,no,67,30f18e6e8f65
+L034-003,L034,Meta,responsibilities,1,no,26,82410e53a82e
+L034-004,L034,Meta,responsibilities,2,no,22,0c8a72f2acad
+L034-005,L034,Meta,responsibilities,3,no,10,d5a6354b5f0f
+L034-006,L034,Meta,responsibilities,4,no,16,af0572a7a8da
+L034-007,L034,Meta,responsibilities,5,no,18,e9574476d71b
+L034-008,L034,Meta,responsibilities,6,no,12,9f601485265f
+L034-009,L034,Meta,responsibilities,7,no,12,8bd24310f418
+L034-010,L034,Meta,responsibilities,8,no,11,0771d1dc358f
+L034-011,L034,Meta,responsibilities,9,no,10,fd077b69485c
+L034-012,L034,Meta,responsibilities,10,no,9,cba0af9f2676
+L034-013,L034,Meta,minimum_qualifications,1,no,18,8118d8c6bdc9
+L034-014,L034,Meta,minimum_qualifications,2,no,14,1ce9bb6e6e4b
+L034-015,L034,Meta,minimum_qualifications,3,no,10,dd4c7385ae21
+L034-016,L034,Meta,minimum_qualifications,4,no,8,dbad7e1af056
+L034-017,L034,Meta,minimum_qualifications,5,no,17,f74bc8a27e4e
+L034-018,L034,Meta,minimum_qualifications,6,no,13,c89dbf070685
+L034-019,L034,Meta,minimum_qualifications,7,no,20,2e0720df1c70
+L034-020,L034,Meta,preferred_qualifications,1,no,9,dc6cc14f8b14
+L034-021,L034,Meta,preferred_qualifications,2,no,18,2aa8b0d5d3b2
+L034-022,L034,Meta,preferred_qualifications,3,no,3,351c4f6cfcb2
+L034-023,L034,Meta,preferred_qualifications,4,no,18,7329717dfacc
+L034-024,L034,Meta,preferred_qualifications,5,no,17,b87ace7f0a61
+L034-025,L034,Meta,preferred_qualifications,6,no,15,3834d3935eb5
+L035-001,L035,Amazon (AWS),about,1,no,64,1090c622e9b4
+L035-002,L035,Amazon (AWS),about,2,no,8,c32fac34de3f
+L035-003,L035,Amazon (AWS),about,3,no,126,e9177405ff2a
+L035-004,L035,Amazon (AWS),responsibilities,1,no,15,7075e2bc8837
+L035-005,L035,Amazon (AWS),responsibilities,2,no,11,379989c63935
+L035-006,L035,Amazon (AWS),responsibilities,3,no,33,829fd59ef88d
+L035-007,L035,Amazon (AWS),responsibilities,4,no,48,b40a4e8fa666
+L035-008,L035,Amazon (AWS),responsibilities,5,no,36,93c1de92076a
+L035-009,L035,Amazon (AWS),responsibilities,6,no,26,2f7cd3d0eab8
+L035-010,L035,Amazon (AWS),responsibilities,7,no,26,92b46ceffd06
+L035-011,L035,Amazon (AWS),responsibilities,8,no,23,34f748daa0e8
+L035-012,L035,Amazon (AWS),responsibilities,9,no,15,326ef3c7c1e6
+L035-013,L035,Amazon (AWS),minimum_qualifications,1,no,8,1508e03cb0eb
+L035-014,L035,Amazon (AWS),minimum_qualifications,2,no,18,a6529a7288eb
+L035-015,L035,Amazon (AWS),minimum_qualifications,3,no,8,409b70f19acc
+L035-016,L035,Amazon (AWS),preferred_qualifications,1,no,10,6f9a5e401315
+L035-017,L035,Amazon (AWS),preferred_qualifications,2,no,6,bfd3594020e3
+L037-001,L037,Amazon (AWS),about,1,no,19,c315fcdbe829
+L037-002,L037,Amazon (AWS),about,2,yes,7,017980e4e94e
+L037-003,L037,Amazon (AWS),about,3,no,118,554bf7f2790e
+L037-004,L037,Amazon (AWS),about,4,no,69,cdfe16b3c5f8
+L037-005,L037,Amazon (AWS),about,5,no,10,1c3c920d4324
+L037-006,L037,Amazon (AWS),about,6,no,35,2f64ac1959ff
+L037-007,L037,Amazon (AWS),about,7,no,19,d4ac06bc804e
+L037-008,L037,Amazon (AWS),about,8,no,13,a2c4ef6466d2
+L037-009,L037,Amazon (AWS),about,9,no,23,2de06f53b112
+L037-010,L037,Amazon (AWS),about,10,no,11,f23a0b080391
+L037-011,L037,Amazon (AWS),about,11,no,18,73038ca74a51
+L037-012,L037,Amazon (AWS),about,12,no,12,765a8b2b0371
+L037-013,L037,Amazon (AWS),responsibilities,1,no,21,347020e04c43
+L037-014,L037,Amazon (AWS),responsibilities,2,no,13,fd52943f72e1
+L037-015,L037,Amazon (AWS),responsibilities,3,no,29,7e25e3904854
+L037-016,L037,Amazon (AWS),responsibilities,4,no,31,1f4ed0f1bd0d
+L037-017,L037,Amazon (AWS),responsibilities,5,no,15,e7d3afc018a9
+L037-018,L037,Amazon (AWS),responsibilities,6,no,23,2de06f53b112
+L037-019,L037,Amazon (AWS),responsibilities,7,no,24,dcf16c5196fc
+L037-020,L037,Amazon (AWS),responsibilities,8,no,9,91ce42cca6b5
+L037-021,L037,Amazon (AWS),responsibilities,9,no,13,ea560a0b0fc8
+L037-022,L037,Amazon (AWS),minimum_qualifications,1,no,3,c486c780763c
+L037-023,L037,Amazon (AWS),minimum_qualifications,2,no,13,20f824795bf0
+L037-024,L037,Amazon (AWS),minimum_qualifications,3,no,12,45c7394bed3f
+L037-025,L037,Amazon (AWS),minimum_qualifications,4,no,4,7d34a1116723
+L037-026,L037,Amazon (AWS),preferred_qualifications,1,no,13,9e458c3ffd3f
+L037-027,L037,Amazon (AWS),preferred_qualifications,2,no,3,9cf4e3b705ad
+L039-001,L039,Amazon (AWS),about,1,no,62,4c93e8cbbfde
+L039-002,L039,Amazon (AWS),about,2,no,103,c6fecdcdbd0c
+L039-003,L039,Amazon (AWS),about,3,no,6,1303435f784e
+L039-004,L039,Amazon (AWS),responsibilities,1,yes,2,9edf51b799dd
+L039-005,L039,Amazon (AWS),responsibilities,2,no,27,9f9ee79bdb5f
+L039-006,L039,Amazon (AWS),responsibilities,3,no,29,99055caa5c56
+L039-007,L039,Amazon (AWS),responsibilities,4,no,24,2de832a459bf
+L039-008,L039,Amazon (AWS),responsibilities,5,no,20,89eb9688e987
+L039-009,L039,Amazon (AWS),responsibilities,6,yes,7,6e3000022e80
+L039-010,L039,Amazon (AWS),responsibilities,7,no,50,b29a39d4cdcd
+L039-011,L039,Amazon (AWS),responsibilities,8,no,24,af189e6d3bd0
+L039-012,L039,Amazon (AWS),responsibilities,9,no,18,6e3982b9672e
+L039-013,L039,Amazon (AWS),responsibilities,10,no,19,9a7e16e25d26
+L039-014,L039,Amazon (AWS),responsibilities,11,yes,4,d5962b71b6d1
+L039-015,L039,Amazon (AWS),responsibilities,12,no,29,98e74db4e9e1
+L039-016,L039,Amazon (AWS),responsibilities,13,no,17,c5996010d291
+L039-017,L039,Amazon (AWS),responsibilities,14,no,19,e208e42d597a
+L039-018,L039,Amazon (AWS),responsibilities,15,no,23,83ecb13b2379
+L039-019,L039,Amazon (AWS),responsibilities,16,no,14,233fcc90af6c
+L039-020,L039,Amazon (AWS),minimum_qualifications,1,no,27,58561e80c2e8
+L039-021,L039,Amazon (AWS),minimum_qualifications,2,no,23,06a53a853744
+L039-022,L039,Amazon (AWS),minimum_qualifications,3,no,13,2b50190f4146
+L039-023,L039,Amazon (AWS),minimum_qualifications,4,no,20,cda3d093e289
+L039-024,L039,Amazon (AWS),minimum_qualifications,5,no,26,155e29818e4e
+L039-025,L039,Amazon (AWS),minimum_qualifications,6,no,21,3ec843fd8e4a
+L039-026,L039,Amazon (AWS),minimum_qualifications,7,no,10,1525cc8c5a6e
+L039-027,L039,Amazon (AWS),preferred_qualifications,1,no,6,3249711096f8
+L039-028,L039,Amazon (AWS),preferred_qualifications,2,no,8,c4ef5321329a
+L039-029,L039,Amazon (AWS),preferred_qualifications,3,no,22,cdb341e99c34
+L039-030,L039,Amazon (AWS),preferred_qualifications,4,no,11,b898655f2680
+L039-031,L039,Amazon (AWS),preferred_qualifications,5,no,12,4a56dc4a4130
+L040-001,L040,Microsoft,about,1,no,70,164220719b04
+L040-002,L040,Microsoft,about,2,no,75,7b79654d9d6c
+L040-003,L040,Microsoft,about,3,no,62,4926e4859195
+L040-004,L040,Microsoft,about,4,yes,5,73b15a4eb2f0
+L040-005,L040,Microsoft,about,5,no,18,6ad80ab25acf
+L040-006,L040,Microsoft,about,6,no,28,4dbe42b4ba58
+L040-007,L040,Microsoft,about,7,no,31,0b64e75512fd
+L040-008,L040,Microsoft,about,8,no,27,669ddb60367b
+L040-009,L040,Microsoft,about,9,no,24,b53e310f5b06
+L040-010,L040,Microsoft,about,10,no,22,5e106cf74c7a
+L040-011,L040,Microsoft,responsibilities,1,yes,5,de8a7b2e2c41
+L040-012,L040,Microsoft,responsibilities,2,no,31,21c9ff3b234d
+L040-013,L040,Microsoft,responsibilities,3,no,26,f8a31ee64848
+L040-014,L040,Microsoft,responsibilities,4,no,25,61ac40c410d1
+L040-015,L040,Microsoft,responsibilities,5,no,21,4d1b7e8350db
+L040-016,L040,Microsoft,responsibilities,6,no,25,5efc47b8591d
+L040-017,L040,Microsoft,responsibilities,7,yes,5,6160d114798d
+L040-018,L040,Microsoft,responsibilities,8,no,28,988ce30b4e33
+L040-019,L040,Microsoft,responsibilities,9,no,29,0f0e934cacdb
+L040-020,L040,Microsoft,responsibilities,10,no,23,65f12c280a5e
+L040-021,L040,Microsoft,responsibilities,11,no,27,5f8c7dc4647c
+L040-022,L040,Microsoft,responsibilities,12,no,19,3cb7f183ad76
+L040-023,L040,Microsoft,responsibilities,13,yes,5,168d9f5980c7
+L040-024,L040,Microsoft,responsibilities,14,no,26,4d3e38ba4abb
+L040-025,L040,Microsoft,responsibilities,15,no,21,f19c17064bb8
+L040-026,L040,Microsoft,responsibilities,16,no,28,3c5dc690d6c9
+L040-027,L040,Microsoft,responsibilities,17,no,23,50f4f50da1ef
+L040-028,L040,Microsoft,responsibilities,18,no,21,831b2aea9736
+L040-029,L040,Microsoft,responsibilities,19,yes,4,242d0e918b46
+L040-030,L040,Microsoft,responsibilities,20,no,14,d0c39bc85eb7
+L040-031,L040,Microsoft,responsibilities,21,no,23,64894a09d0db
+L040-032,L040,Microsoft,responsibilities,22,no,17,b287cc292255
+L040-033,L040,Microsoft,responsibilities,23,no,22,f297aa644f04
+L040-034,L040,Microsoft,responsibilities,24,no,20,0ebaf9e020e7
+L040-035,L040,Microsoft,minimum_qualifications,1,no,24,f22ed53ef208
+L040-036,L040,Microsoft,minimum_qualifications,2,no,25,fb2a357331d8
+L040-037,L040,Microsoft,minimum_qualifications,3,no,3,ba10b4a2c8f5
+L040-038,L040,Microsoft,minimum_qualifications,4,no,25,968d5447f834
+L040-039,L040,Microsoft,minimum_qualifications,5,no,25,0cabca7390f3
+L040-040,L040,Microsoft,minimum_qualifications,6,no,18,fe038a2d6858
+L040-041,L040,Microsoft,preferred_qualifications,1,no,24,ce938506b22e
+L040-042,L040,Microsoft,preferred_qualifications,2,no,25,156f3636ee67
+L040-043,L040,Microsoft,preferred_qualifications,3,no,3,ba10b4a2c8f5
+L040-044,L040,Microsoft,preferred_qualifications,4,no,12,acda76d4b6b7
+L040-045,L040,Microsoft,preferred_qualifications,5,no,7,25e57a4f5363
+L040-046,L040,Microsoft,preferred_qualifications,6,no,18,e50a8047f7d4
+L040-047,L040,Microsoft,preferred_qualifications,7,no,14,422e96c7cbe0
+L040-048,L040,Microsoft,preferred_qualifications,8,no,24,dd2db03faa2a
+L040-049,L040,Microsoft,preferred_qualifications,9,no,23,dc636b17e75a
+L040-050,L040,Microsoft,preferred_qualifications,10,no,16,fc6c1c1b1af6
+L040-051,L040,Microsoft,preferred_qualifications,11,no,33,2438fbc6bb44
+L042-001,L042,Amazon (AWS),about,1,no,53,2f3d7adfb8ca
+L042-002,L042,Amazon (AWS),about,2,yes,7,ccfd62296c31
+L042-003,L042,Amazon (AWS),about,3,no,108,7c1abe0fb521
+L042-004,L042,Amazon (AWS),responsibilities,1,no,16,5bbcc181e26f
+L042-005,L042,Amazon (AWS),responsibilities,2,no,8,f4357f8757c3
+L042-006,L042,Amazon (AWS),responsibilities,3,no,25,589c559e62bc
+L042-007,L042,Amazon (AWS),responsibilities,4,no,33,de50436f2eae
+L042-008,L042,Amazon (AWS),responsibilities,5,no,29,602a9d041f6b
+L042-009,L042,Amazon (AWS),responsibilities,6,no,33,0e851952bb4e
+L042-010,L042,Amazon (AWS),responsibilities,7,no,27,10b23db9c6e2
+L042-011,L042,Amazon (AWS),responsibilities,8,no,23,ba3a8eb2aec0
+L042-012,L042,Amazon (AWS),responsibilities,9,no,19,3ba6425ff86b
+L042-013,L042,Amazon (AWS),minimum_qualifications,1,no,13,55615a888f81
+L042-014,L042,Amazon (AWS),minimum_qualifications,2,no,8,cb35a6d02481
+L042-015,L042,Amazon (AWS),minimum_qualifications,3,no,11,21673e48c784
+L042-016,L042,Amazon (AWS),minimum_qualifications,4,no,8,ecaa3a0d6371
+L042-017,L042,Amazon (AWS),preferred_qualifications,1,no,9,491f1df0d727
+L042-018,L042,Amazon (AWS),preferred_qualifications,2,no,12,27da29603a98
+L043-001,L043,Google,about,1,no,161,411d010e2f0c
+L043-002,L043,Google,responsibilities,1,no,33,d7470bd56d18
+L043-003,L043,Google,responsibilities,2,no,42,29722f4e6f1f
+L043-004,L043,Google,responsibilities,3,no,36,53f1a83b50ec
+L043-005,L043,Google,responsibilities,4,no,24,ea14a7233a08
+L043-006,L043,Google,minimum_qualifications,1,no,6,e9f653bd380e
+L043-007,L043,Google,minimum_qualifications,2,no,9,d96ae7414484
+L043-008,L043,Google,minimum_qualifications,3,no,17,65fef93f86ec
+L043-009,L043,Google,minimum_qualifications,4,no,17,e8c41f4b61d1
+L043-010,L043,Google,minimum_qualifications,5,no,8,f1bbfa6a69db
+L043-011,L043,Google,minimum_qualifications,6,no,9,bfe331d09f64
+L043-012,L043,Google,preferred_qualifications,1,no,15,14b9a1fab1d1
+L043-013,L043,Google,preferred_qualifications,2,no,9,87553df4d294
+L043-014,L043,Google,preferred_qualifications,3,no,11,391fdfbb51a1
+L043-015,L043,Google,preferred_qualifications,4,no,18,d933c82143b9
+L043-016,L043,Google,preferred_qualifications,5,no,6,b9e2c4465c9b
+L044-001,L044,Google,about,1,no,92,a8f1087fde9c
+L044-002,L044,Google,about,2,no,30,3e826065543f
+L044-003,L044,Google,about,3,no,79,eff37a5769e1
+L044-004,L044,Google,about,4,no,43,bd64597212a2
+L044-005,L044,Google,about,5,no,75,b29b634d6d29
+L044-006,L044,Google,responsibilities,1,no,33,d7470bd56d18
+L044-007,L044,Google,responsibilities,2,no,35,7075add0a0cc
+L044-008,L044,Google,responsibilities,3,no,27,b5d73c1cb069
+L044-009,L044,Google,responsibilities,4,no,9,9d5488d18d49
+L044-010,L044,Google,responsibilities,5,no,29,c5ab00379ca7
+L044-011,L044,Google,minimum_qualifications,1,no,6,e9f653bd380e
+L044-012,L044,Google,minimum_qualifications,2,no,9,d96ae7414484
+L044-013,L044,Google,minimum_qualifications,3,no,22,934e2e227be5
+L044-014,L044,Google,minimum_qualifications,4,no,14,20d68a4bb891
+L044-015,L044,Google,preferred_qualifications,1,no,15,7c110ff3af15
+L044-016,L044,Google,preferred_qualifications,2,no,9,87553df4d294
+L045-001,L045,Google,about,1,no,43,55b40235f195
+L045-002,L045,Google,about,2,no,169,da8343f957cc
+L045-003,L045,Google,responsibilities,1,no,12,af08a84ca6bd
+L045-004,L045,Google,responsibilities,2,no,33,d7470bd56d18
+L045-005,L045,Google,responsibilities,3,no,29,a1f3e6b7a743
+L045-006,L045,Google,responsibilities,4,no,27,b5d73c1cb069
+L045-007,L045,Google,minimum_qualifications,1,no,6,e9f653bd380e
+L045-008,L045,Google,minimum_qualifications,2,no,9,d96ae7414484
+L045-009,L045,Google,minimum_qualifications,3,no,13,6170c0ab1b93
+L045-010,L045,Google,minimum_qualifications,4,no,9,bfe331d09f64
+L045-011,L045,Google,preferred_qualifications,1,no,15,dfaae43d7167
+L045-012,L045,Google,preferred_qualifications,2,no,6,b9e2c4465c9b
+L045-013,L045,Google,preferred_qualifications,3,no,14,170d8e2207b8
+L045-014,L045,Google,preferred_qualifications,4,no,11,391fdfbb51a1
+L045-015,L045,Google,preferred_qualifications,5,no,14,9e47d785418f
+L045-016,L045,Google,preferred_qualifications,6,no,16,5f8fdf0577e0
+L046-001,L046,Amazon (AWS),about,1,no,62,4c93e8cbbfde
+L046-002,L046,Amazon (AWS),about,2,no,103,c6fecdcdbd0c
+L046-003,L046,Amazon (AWS),responsibilities,1,yes,2,9edf51b799dd
+L046-004,L046,Amazon (AWS),responsibilities,2,no,27,9f9ee79bdb5f
+L046-005,L046,Amazon (AWS),responsibilities,3,no,29,99055caa5c56
+L046-006,L046,Amazon (AWS),responsibilities,4,no,24,2de832a459bf
+L046-007,L046,Amazon (AWS),responsibilities,5,no,20,89eb9688e987
+L046-008,L046,Amazon (AWS),responsibilities,6,yes,7,f787b5aae7aa
+L046-009,L046,Amazon (AWS),responsibilities,7,no,50,b29a39d4cdcd
+L046-010,L046,Amazon (AWS),responsibilities,8,no,24,af189e6d3bd0
+L046-011,L046,Amazon (AWS),responsibilities,9,no,18,6e3982b9672e
+L046-012,L046,Amazon (AWS),responsibilities,10,no,19,9a7e16e25d26
+L046-013,L046,Amazon (AWS),responsibilities,11,yes,4,c3312e263345
+L046-014,L046,Amazon (AWS),responsibilities,12,no,29,98e74db4e9e1
+L046-015,L046,Amazon (AWS),responsibilities,13,no,17,c5996010d291
+L046-016,L046,Amazon (AWS),responsibilities,14,no,19,e208e42d597a
+L046-017,L046,Amazon (AWS),responsibilities,15,no,23,83ecb13b2379
+L046-018,L046,Amazon (AWS),responsibilities,16,no,14,233fcc90af6c
+L046-019,L046,Amazon (AWS),minimum_qualifications,1,no,12,4f8794930b45
+L046-020,L046,Amazon (AWS),minimum_qualifications,2,no,48,ae1e4c99fb45
+L046-021,L046,Amazon (AWS),minimum_qualifications,3,no,20,cda3d093e289
+L046-022,L046,Amazon (AWS),minimum_qualifications,4,no,23,06a53a853744
+L046-023,L046,Amazon (AWS),minimum_qualifications,5,no,26,155e29818e4e
+L046-024,L046,Amazon (AWS),minimum_qualifications,6,no,13,2b50190f4146
+L046-025,L046,Amazon (AWS),minimum_qualifications,7,no,21,3ec843fd8e4a
+L046-026,L046,Amazon (AWS),preferred_qualifications,1,no,8,c4ef5321329a
+L046-027,L046,Amazon (AWS),preferred_qualifications,2,no,22,cdb341e99c34
+L046-028,L046,Amazon (AWS),preferred_qualifications,3,no,11,b898655f2680
+L046-029,L046,Amazon (AWS),preferred_qualifications,4,no,11,779b47fac6e4
+L046-030,L046,Amazon (AWS),preferred_qualifications,5,no,13,0db0675e61bf
+L047-001,L047,Microsoft,about,1,no,70,164220719b04
+L047-002,L047,Microsoft,about,2,no,75,7b79654d9d6c
+L047-003,L047,Microsoft,about,3,no,62,4926e4859195
+L047-004,L047,Microsoft,about,4,yes,5,73b15a4eb2f0
+L047-005,L047,Microsoft,about,5,no,18,6ad80ab25acf
+L047-006,L047,Microsoft,about,6,no,28,4dbe42b4ba58
+L047-007,L047,Microsoft,about,7,no,31,0b64e75512fd
+L047-008,L047,Microsoft,about,8,no,27,669ddb60367b
+L047-009,L047,Microsoft,about,9,no,24,b53e310f5b06
+L047-010,L047,Microsoft,about,10,no,22,5e106cf74c7a
+L047-011,L047,Microsoft,responsibilities,1,yes,5,de8a7b2e2c41
+L047-012,L047,Microsoft,responsibilities,2,no,31,21c9ff3b234d
+L047-013,L047,Microsoft,responsibilities,3,no,26,f8a31ee64848
+L047-014,L047,Microsoft,responsibilities,4,no,25,61ac40c410d1
+L047-015,L047,Microsoft,responsibilities,5,no,21,4d1b7e8350db
+L047-016,L047,Microsoft,responsibilities,6,no,25,5efc47b8591d
+L047-017,L047,Microsoft,responsibilities,7,yes,5,6160d114798d
+L047-018,L047,Microsoft,responsibilities,8,no,28,988ce30b4e33
+L047-019,L047,Microsoft,responsibilities,9,no,29,0f0e934cacdb
+L047-020,L047,Microsoft,responsibilities,10,no,23,65f12c280a5e
+L047-021,L047,Microsoft,responsibilities,11,no,27,5f8c7dc4647c
+L047-022,L047,Microsoft,responsibilities,12,no,19,3cb7f183ad76
+L047-023,L047,Microsoft,responsibilities,13,yes,5,168d9f5980c7
+L047-024,L047,Microsoft,responsibilities,14,no,26,4d3e38ba4abb
+L047-025,L047,Microsoft,responsibilities,15,no,21,f19c17064bb8
+L047-026,L047,Microsoft,responsibilities,16,no,28,3c5dc690d6c9
+L047-027,L047,Microsoft,responsibilities,17,no,23,50f4f50da1ef
+L047-028,L047,Microsoft,responsibilities,18,no,21,831b2aea9736
+L047-029,L047,Microsoft,responsibilities,19,yes,4,242d0e918b46
+L047-030,L047,Microsoft,responsibilities,20,no,14,d0c39bc85eb7
+L047-031,L047,Microsoft,responsibilities,21,no,23,64894a09d0db
+L047-032,L047,Microsoft,responsibilities,22,no,17,b287cc292255
+L047-033,L047,Microsoft,responsibilities,23,no,22,f297aa644f04
+L047-034,L047,Microsoft,responsibilities,24,no,20,0ebaf9e020e7
+L047-035,L047,Microsoft,minimum_qualifications,1,no,24,f22ed53ef208
+L047-036,L047,Microsoft,minimum_qualifications,2,no,25,fb2a357331d8
+L047-037,L047,Microsoft,minimum_qualifications,3,no,3,ba10b4a2c8f5
+L047-038,L047,Microsoft,minimum_qualifications,4,no,25,968d5447f834
+L047-039,L047,Microsoft,minimum_qualifications,5,no,25,0cabca7390f3
+L047-040,L047,Microsoft,minimum_qualifications,6,no,18,fe038a2d6858
+L047-041,L047,Microsoft,preferred_qualifications,1,no,24,ce938506b22e
+L047-042,L047,Microsoft,preferred_qualifications,2,no,25,156f3636ee67
+L047-043,L047,Microsoft,preferred_qualifications,3,no,3,ba10b4a2c8f5
+L047-044,L047,Microsoft,preferred_qualifications,4,no,12,acda76d4b6b7
+L047-045,L047,Microsoft,preferred_qualifications,5,no,7,25e57a4f5363
+L047-046,L047,Microsoft,preferred_qualifications,6,no,18,e50a8047f7d4
+L047-047,L047,Microsoft,preferred_qualifications,7,no,14,422e96c7cbe0
+L047-048,L047,Microsoft,preferred_qualifications,8,no,24,dd2db03faa2a
+L047-049,L047,Microsoft,preferred_qualifications,9,no,23,dc636b17e75a
+L047-050,L047,Microsoft,preferred_qualifications,10,no,16,fc6c1c1b1af6
+L047-051,L047,Microsoft,preferred_qualifications,11,no,33,2438fbc6bb44
+L048-001,L048,Microsoft,about,1,no,70,164220719b04
+L048-002,L048,Microsoft,about,2,no,75,7b79654d9d6c
+L048-003,L048,Microsoft,about,3,no,62,4926e4859195
+L048-004,L048,Microsoft,about,4,yes,5,73b15a4eb2f0
+L048-005,L048,Microsoft,about,5,no,18,6ad80ab25acf
+L048-006,L048,Microsoft,about,6,no,28,4dbe42b4ba58
+L048-007,L048,Microsoft,about,7,no,31,0b64e75512fd
+L048-008,L048,Microsoft,about,8,no,27,669ddb60367b
+L048-009,L048,Microsoft,about,9,no,24,b53e310f5b06
+L048-010,L048,Microsoft,about,10,no,22,5e106cf74c7a
+L048-011,L048,Microsoft,responsibilities,1,yes,5,de8a7b2e2c41
+L048-012,L048,Microsoft,responsibilities,2,no,31,21c9ff3b234d
+L048-013,L048,Microsoft,responsibilities,3,no,26,f8a31ee64848
+L048-014,L048,Microsoft,responsibilities,4,no,25,61ac40c410d1
+L048-015,L048,Microsoft,responsibilities,5,no,21,4d1b7e8350db
+L048-016,L048,Microsoft,responsibilities,6,no,25,5efc47b8591d
+L048-017,L048,Microsoft,responsibilities,7,yes,5,6160d114798d
+L048-018,L048,Microsoft,responsibilities,8,no,28,988ce30b4e33
+L048-019,L048,Microsoft,responsibilities,9,no,29,0f0e934cacdb
+L048-020,L048,Microsoft,responsibilities,10,no,23,65f12c280a5e
+L048-021,L048,Microsoft,responsibilities,11,no,27,5f8c7dc4647c
+L048-022,L048,Microsoft,responsibilities,12,no,19,3cb7f183ad76
+L048-023,L048,Microsoft,responsibilities,13,yes,5,168d9f5980c7
+L048-024,L048,Microsoft,responsibilities,14,no,26,4d3e38ba4abb
+L048-025,L048,Microsoft,responsibilities,15,no,21,f19c17064bb8
+L048-026,L048,Microsoft,responsibilities,16,no,28,3c5dc690d6c9
+L048-027,L048,Microsoft,responsibilities,17,no,23,50f4f50da1ef
+L048-028,L048,Microsoft,responsibilities,18,no,21,831b2aea9736
+L048-029,L048,Microsoft,responsibilities,19,yes,4,242d0e918b46
+L048-030,L048,Microsoft,responsibilities,20,no,14,d0c39bc85eb7
+L048-031,L048,Microsoft,responsibilities,21,no,23,64894a09d0db
+L048-032,L048,Microsoft,responsibilities,22,no,17,b287cc292255
+L048-033,L048,Microsoft,responsibilities,23,no,22,f297aa644f04
+L048-034,L048,Microsoft,responsibilities,24,no,20,0ebaf9e020e7
+L048-035,L048,Microsoft,minimum_qualifications,1,no,24,f22ed53ef208
+L048-036,L048,Microsoft,minimum_qualifications,2,no,25,fb2a357331d8
+L048-037,L048,Microsoft,minimum_qualifications,3,no,3,ba10b4a2c8f5
+L048-038,L048,Microsoft,minimum_qualifications,4,no,25,968d5447f834
+L048-039,L048,Microsoft,minimum_qualifications,5,no,25,0cabca7390f3
+L048-040,L048,Microsoft,minimum_qualifications,6,no,18,fe038a2d6858
+L048-041,L048,Microsoft,preferred_qualifications,1,no,24,ce938506b22e
+L048-042,L048,Microsoft,preferred_qualifications,2,no,25,156f3636ee67
+L048-043,L048,Microsoft,preferred_qualifications,3,no,3,ba10b4a2c8f5
+L049-001,L049,Microsoft,about,1,no,51,a89dbc1da16e
+L049-002,L049,Microsoft,about,2,no,54,2bc42c1966b8
+L049-003,L049,Microsoft,about,3,no,35,2e14e58a8563
+L049-004,L049,Microsoft,about,4,no,62,4926e4859195
+L049-005,L049,Microsoft,responsibilities,1,no,26,c707dc16c3c0
+L049-006,L049,Microsoft,responsibilities,2,no,27,4fa3c1c8fdca
+L049-007,L049,Microsoft,responsibilities,3,no,27,27591d5acb58
+L049-008,L049,Microsoft,responsibilities,4,no,28,d28297ba1677
+L049-009,L049,Microsoft,responsibilities,5,no,25,5d855ecfd7d0
+L049-010,L049,Microsoft,responsibilities,6,no,23,b9dc30bfb6df
+L049-011,L049,Microsoft,responsibilities,7,no,26,035817741030
+L049-012,L049,Microsoft,responsibilities,8,no,29,309e50d4cc89
+L049-013,L049,Microsoft,minimum_qualifications,1,no,18,eaf3ec8d410c
+L049-014,L049,Microsoft,minimum_qualifications,2,no,31,0279950b357c
+L049-015,L049,Microsoft,minimum_qualifications,3,no,14,129e5352a1f2
+L049-016,L049,Microsoft,minimum_qualifications,4,no,8,213549aad0bd
+L049-017,L049,Microsoft,preferred_qualifications,1,no,8,93b02ff5c380
+L049-018,L049,Microsoft,preferred_qualifications,2,no,18,5d95078d51a0
+L049-019,L049,Microsoft,preferred_qualifications,3,no,9,df81e8ed6be4
+L049-020,L049,Microsoft,preferred_qualifications,4,no,6,f0092c27d098
+L050-001,L050,Microsoft,about,1,no,59,fcdb894fe886
+L050-002,L050,Microsoft,about,2,no,54,2bc42c1966b8
+L050-003,L050,Microsoft,about,3,no,35,2e14e58a8563
+L050-004,L050,Microsoft,about,4,no,62,4926e4859195
+L050-005,L050,Microsoft,responsibilities,1,no,26,c707dc16c3c0
+L050-006,L050,Microsoft,responsibilities,2,no,27,4fa3c1c8fdca
+L050-007,L050,Microsoft,responsibilities,3,no,27,27591d5acb58
+L050-008,L050,Microsoft,responsibilities,4,no,28,d28297ba1677
+L050-009,L050,Microsoft,responsibilities,5,no,25,5d855ecfd7d0
+L050-010,L050,Microsoft,responsibilities,6,no,23,b9dc30bfb6df
+L050-011,L050,Microsoft,responsibilities,7,no,26,035817741030
+L050-012,L050,Microsoft,responsibilities,8,no,29,309e50d4cc89
+L050-013,L050,Microsoft,minimum_qualifications,1,no,18,eaf3ec8d410c
+L050-014,L050,Microsoft,minimum_qualifications,2,no,31,0279950b357c
+L050-015,L050,Microsoft,minimum_qualifications,3,no,14,129e5352a1f2
+L050-016,L050,Microsoft,minimum_qualifications,4,no,8,213549aad0bd
+L050-017,L050,Microsoft,preferred_qualifications,1,no,8,93b02ff5c380
+L050-018,L050,Microsoft,preferred_qualifications,2,no,18,5d95078d51a0
+L050-019,L050,Microsoft,preferred_qualifications,3,no,9,df81e8ed6be4
+L050-020,L050,Microsoft,preferred_qualifications,4,no,6,f0092c27d098
+L052-001,L052,Anthropic,about,1,no,36,9a8c575df810
+L052-002,L052,Anthropic,about,2,no,65,2ab14bdbfd6f
+L052-003,L052,Anthropic,about,3,no,42,46abea54cb02
+L052-004,L052,Anthropic,responsibilities,1,yes,2,3b4287cbf8f1
+L052-005,L052,Anthropic,responsibilities,2,no,18,075e996da9af
+L052-006,L052,Anthropic,responsibilities,3,no,13,d31c0a2028a7
+L052-007,L052,Anthropic,responsibilities,4,no,29,0ed215a4505a
+L052-008,L052,Anthropic,responsibilities,5,no,26,41eda4597505
+L052-009,L052,Anthropic,responsibilities,6,no,24,959072f8f5c2
+L052-010,L052,Anthropic,responsibilities,7,no,14,b943655d43e7
+L052-011,L052,Anthropic,responsibilities,8,no,10,cd5e5191c42b
+L052-012,L052,Anthropic,responsibilities,9,no,13,784fe9dcccc8
+L052-013,L052,Anthropic,responsibilities,10,yes,1,2c874671bfe1
+L052-014,L052,Anthropic,responsibilities,11,no,34,133f71461a40
+L052-015,L052,Anthropic,responsibilities,12,no,30,627ab3c7873b
+L052-016,L052,Anthropic,responsibilities,13,no,22,3a04f877da97
+L052-017,L052,Anthropic,responsibilities,14,no,21,0ef1806f5484
+L052-018,L052,Anthropic,minimum_qualifications,1,no,20,d60e07003eb3
+L052-019,L052,Anthropic,minimum_qualifications,2,no,21,3656e09a261a
+L052-020,L052,Anthropic,minimum_qualifications,3,no,20,fbe171599558
+L052-021,L052,Anthropic,minimum_qualifications,4,no,16,8fa98699cf14
+L052-022,L052,Anthropic,minimum_qualifications,5,no,22,99efbec85a52
+L052-023,L052,Anthropic,minimum_qualifications,6,no,22,a85d08afe511
+L052-024,L052,Anthropic,minimum_qualifications,7,no,9,4aedf285a0c5
+L052-025,L052,Anthropic,minimum_qualifications,8,no,11,63cc237cbf17
+L052-026,L052,Anthropic,minimum_qualifications,9,no,15,30d07f0ec152
+L052-027,L052,Anthropic,preferred_qualifications,1,no,5,4e3b3e7369cb
+L052-028,L052,Anthropic,preferred_qualifications,2,no,6,be8480077ab9
+L052-029,L052,Anthropic,preferred_qualifications,3,no,7,74a1e3e1580a
+L052-030,L052,Anthropic,preferred_qualifications,4,no,10,56496a925567
+L053-001,L053,OpenAI,about,1,no,63,ee7ac82b32b5
+L053-002,L053,OpenAI,responsibilities,1,no,12,0d0f60075b62
+L053-003,L053,OpenAI,responsibilities,2,no,11,2b1acf49ec11
+L053-004,L053,OpenAI,responsibilities,3,no,9,b4ffe838a2fb
+L053-005,L053,OpenAI,responsibilities,4,no,12,6156ab13f5e3
+L053-006,L053,OpenAI,responsibilities,5,no,12,5d749349cfbc
+L053-007,L053,OpenAI,responsibilities,6,no,13,ff0cd15a888d
+L053-008,L053,OpenAI,responsibilities,7,no,10,83a2806e0bd9
+L053-009,L053,OpenAI,responsibilities,8,no,10,181353a243f4
+L053-010,L053,OpenAI,minimum_qualifications,1,no,10,bec667d82774
+L053-011,L053,OpenAI,minimum_qualifications,2,no,13,ac60bcb68986
+L053-012,L053,OpenAI,minimum_qualifications,3,no,6,92f4809b47e1
+L053-013,L053,OpenAI,minimum_qualifications,4,no,8,1d547442fd4a
+L053-014,L053,OpenAI,minimum_qualifications,5,no,11,992fa1a9d656
+L053-015,L053,OpenAI,minimum_qualifications,6,no,12,6f605cc631d2
