@@ -60,6 +60,8 @@
 - No change to `listings.csv`.
 
 ## Unreleased (2026-12-05)
+- Codebook v0.3 adopted as the working codebook (`docs/codebook_v03.md`); `docs/codebook_v03_decisions.md` added (2026-12-06): five placement decisions settled against the literature. Sentence units replace the 60-word rule; `social_risk_undifferentiated` and `risk_direction` added; headline measure fixed as A1 against B with three sensitivity checks.
+- Added `docs/codebook_v03.md` (2026-12-06): revision after the pilot and a first reading of the comparison set. New function codes (`events_outreach`, `impact_management`, `grievance_handling`, `fair_process`, `engagement_planning`, `logistics_conditions`), relational duties reported separately, a splitting rule for long paragraphs, and posting-level codes for named standards and rights holders. Nothing coded with it yet.
 - Added `docs/codebook_v02_draft.md`, a draft codebook for review. It moves coding of duties and qualifications to the segment level and sorts duties into communication and reputation functions and community-directed functions. Not yet piloted; `docs/codebook.md` (v0.1) remains the codebook of record until the pilot is done.
 - Added `data/structured/posting_coding_sheet_v02.csv`, a blank posting-level coding sheet for the draft codebook. The segment-level coding sheet contains posting text and is kept in the private archive.
 - Added license files: CC BY 4.0 for data and documentation, MIT for scripts.
