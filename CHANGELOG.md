@@ -60,6 +60,7 @@
 - No change to `listings.csv`.
 
 ## Unreleased (2026-12-05)
+- Comparison set, first pass (2026-12-06): eight community and social performance postings from five mining companies (two from live employer pages, six from Internet Archive copies of employer pages), each checksum-verified. New: `metadata_comparison.csv`, `data/comparison/`, `docs/comparison_set.md`, `docs/term_dictionary_comparison_additions.csv`, `scripts/build_comparison.py`. Posting texts stay private.
 - Wording correction to codebook v0.3 (2026-12-06): the comparison is with the mining industry, not the extractive industries as a whole; a scope note was added. No codes changed.
 - Codebook v0.3 adopted as the working codebook (`docs/codebook_v03.md`); `docs/codebook_v03_decisions.md` added (2026-12-06): five placement decisions settled against the literature. Sentence units replace the 60-word rule; `social_risk_undifferentiated` and `risk_direction` added; headline measure fixed as A1 against B with three sensitivity checks.
 - Added `docs/codebook_v03.md` (2026-12-06): revision after the pilot and a first reading of the comparison set. New function codes (`events_outreach`, `impact_management`, `grievance_handling`, `fair_process`, `engagement_planning`, `logistics_conditions`), relational duties reported separately, a splitting rule for long paragraphs, and posting-level codes for named standards and rights holders. Nothing coded with it yet.
