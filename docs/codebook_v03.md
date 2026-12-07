@@ -4,7 +4,7 @@
 
 ## 1. What the codebook is for
 
-Working question: do community engagement roles in the AI data center industry perform public relations functions, and how far do they resemble the "social license to operate" model of the extractive industries?
+Working question: do community engagement roles in the AI data center industry perform public relations functions, and how far do they resemble the "social license to operate" model of the mining industry?
 
 | Research question | Codes |
 |---|---|
@@ -26,6 +26,10 @@ The headline comparison is A1 against B. A2 is reported as its own group and ent
 ### Design rule 2: the codebook must not favor either sector
 
 Version 0.2 was written from data center postings. Mining postings use a different vocabulary (social performance, social investment, grievance, impact assessment, named standards). Version 0.3 adds codes for those duties so that mining postings are not pushed into `other`, and so that a difference between the sectors is not produced by the instrument.
+
+### Scope of the comparison
+
+The comparison is with mining, not with the extractive industries as a whole. The comparison set holds mining postings only, and the social license literature the codebook draws on is about mining. Oil and gas are outside the claim. The experience field `extractive_industries` keeps its broader name because it records what a posting asks for, which can include oil and gas.
 
 ## 2. Units and general rules
 
