@@ -1,0 +1,9 @@
+term_id,label,pattern,note
+grievance,Grievance or complaints process,(grievance|complaints?\b),Vocabulary common in extractive-sector social performance standards
+social_performance,Social performance,social performance,
+social_investment,Social investment,social investment,
+stakeholder_engagement,Stakeholder engagement,stakeholder engagement,
+indigenous_tribal,Indigenous or tribal relations,(indigenous|tribal|tribes?\b|native american|alaska native|first nations?),
+media_relations,Media relations (broad),\bmedia\b,Broader than the main dictionary's spokesperson pattern; includes social media
+social_risk,Social risk,social risks?,
+community_support,Community support or acceptance,(community support|social acceptance|broad community support),

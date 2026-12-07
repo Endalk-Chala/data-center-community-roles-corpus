@@ -23,3 +23,7 @@
 | Meta | Meta careers search | community engagement (first two result pages of 55 results) | The 6 captured postings. Remote US posting address shows page-not-found. |
 | Crusoe, Lambda | Ashby job board data | same title filter | One events role (Crusoe) and one EHS, community and sustainability director (Lambda); not added. |
 | Giga Energy | Greenhouse and Ashby | board lookup | No public board found under the names tried. |
+
+## 2026-12-06: comparison set (mining companies)
+
+Employer boards searched: jobs.fcx.com (141 open; kept 1), Rio Tinto Workday (177 open; kept 1), Enbridge Workday (46; none), TC Energy Workday (39; none). Internet Archive CDX index queried for official posting addresses on jobs.fcx.com, jobs.teck.com, jobs.kinross.com, jobs.newmont.com, jobs.exxonmobil.com, jobs.barrick.com, jobs.hecla.com, jobs.coeur.com, careers.conocophillips.com (the last four returned no matching captures). Six archived postings with full text kept. See docs/comparison_set.md.
