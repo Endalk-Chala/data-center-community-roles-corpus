@@ -1,0 +1,373 @@
+segment_id,comparison_id,company,line,n_words,text_sha1
+C001-001,C001,Freeport-McMoRan,1,4,bc115c9c1a6e
+C001-002,C001,Freeport-McMoRan,2,3,73c290b042f4
+C001-003,C001,Freeport-McMoRan,3,1,1bf3994417be
+C001-004,C001,Freeport-McMoRan,4,4,373c46861a93
+C001-005,C001,Freeport-McMoRan,5,3,8fe9f7fccc31
+C001-006,C001,Freeport-McMoRan,6,3,257d992ced01
+C001-007,C001,Freeport-McMoRan,7,1,09ca55ca52d2
+C001-008,C001,Freeport-McMoRan,8,1,82da67b21124
+C001-009,C001,Freeport-McMoRan,9,1,c032adc1ff62
+C001-010,C001,Freeport-McMoRan,10,1,a45a7994973a
+C001-011,C001,Freeport-McMoRan,11,1,6b6390a44161
+C001-012,C001,Freeport-McMoRan,12,7,47a9f7387815
+C001-013,C001,Freeport-McMoRan,13,51,744acb9339c4
+C001-014,C001,Freeport-McMoRan,14,4,edf36ebeda35
+C001-015,C001,Freeport-McMoRan,15,56,0db0dbd2bbb6
+C001-016,C001,Freeport-McMoRan,16,102,99653ee34ef4
+C001-017,C001,Freeport-McMoRan,17,11,1fd479b8432f
+C001-018,C001,Freeport-McMoRan,18,4,198de272c6ed
+C001-019,C001,Freeport-McMoRan,19,83,1f6709cfee2c
+C001-020,C001,Freeport-McMoRan,20,20,5950faa16b21
+C001-021,C001,Freeport-McMoRan,21,18,026b571bcd88
+C001-022,C001,Freeport-McMoRan,22,16,e2da33a0185f
+C001-023,C001,Freeport-McMoRan,23,18,38f8773da764
+C001-024,C001,Freeport-McMoRan,24,20,da3ffed7c16d
+C001-025,C001,Freeport-McMoRan,25,25,2cfd0cccb051
+C001-026,C001,Freeport-McMoRan,26,17,0d80d78bd753
+C001-027,C001,Freeport-McMoRan,27,22,4c64d1ff2bff
+C001-028,C001,Freeport-McMoRan,28,40,2cb9887f7af3
+C001-029,C001,Freeport-McMoRan,29,5,633e2e754801
+C001-030,C001,Freeport-McMoRan,30,5,f9266fa465bc
+C001-031,C001,Freeport-McMoRan,31,42,07a94161af8b
+C001-032,C001,Freeport-McMoRan,32,48,a6bdf8e92eb4
+C001-033,C001,Freeport-McMoRan,33,48,3667ef853ddc
+C001-034,C001,Freeport-McMoRan,34,28,bf81a5d12e9c
+C001-035,C001,Freeport-McMoRan,35,2,b8167b073118
+C001-036,C001,Freeport-McMoRan,36,4,08ba2e7dd263
+C001-037,C001,Freeport-McMoRan,37,107,30382dc34c4f
+C001-038,C001,Freeport-McMoRan,38,20,f8b8cfa532cd
+C001-039,C001,Freeport-McMoRan,39,6,f39a9fa68eff
+C001-040,C001,Freeport-McMoRan,40,5,d37e86ba56e8
+C001-041,C001,Freeport-McMoRan,41,5,ca486028a9bd
+C001-042,C001,Freeport-McMoRan,42,10,8b795de40e78
+C001-043,C001,Freeport-McMoRan,43,2,3ec8e9aef06c
+C001-044,C001,Freeport-McMoRan,44,3,7dc79aaa7ad9
+C001-045,C001,Freeport-McMoRan,45,9,9ee68ae8867d
+C001-046,C001,Freeport-McMoRan,46,3,4960a3280c61
+C001-047,C001,Freeport-McMoRan,47,9,d4b94fe0aca9
+C002-001,C002,Rio Tinto (Resolution Copper),1,8,a8e95ab00848
+C002-002,C002,Rio Tinto (Resolution Copper),2,1,cfea419c3b4e
+C002-003,C002,Rio Tinto (Resolution Copper),3,1,9b2b03a9efc4
+C002-004,C002,Rio Tinto (Resolution Copper),4,1,69cbd0d6056a
+C002-005,C002,Rio Tinto (Resolution Copper),5,2,847e82a4f30e
+C002-006,C002,Rio Tinto (Resolution Copper),6,2,4b45bd052111
+C002-007,C002,Rio Tinto (Resolution Copper),7,2,b1d3da002a6e
+C002-008,C002,Rio Tinto (Resolution Copper),8,4,55d37f188e1e
+C002-009,C002,Rio Tinto (Resolution Copper),9,4,bc3499d50322
+C002-010,C002,Rio Tinto (Resolution Copper),10,10,7141650209a7
+C002-011,C002,Rio Tinto (Resolution Copper),11,3,fa9d33fb4815
+C002-012,C002,Rio Tinto (Resolution Copper),12,1,08b3773e28f2
+C002-013,C002,Rio Tinto (Resolution Copper),13,10,f546edf8d223
+C002-014,C002,Rio Tinto (Resolution Copper),14,14,998612d95f0d
+C002-015,C002,Rio Tinto (Resolution Copper),15,4,db2062829fa9
+C002-016,C002,Rio Tinto (Resolution Copper),16,3,22f32503da77
+C002-017,C002,Rio Tinto (Resolution Copper),17,92,2893bd8b0c7f
+C002-018,C002,Rio Tinto (Resolution Copper),18,42,9c9ad900a520
+C002-019,C002,Rio Tinto (Resolution Copper),19,48,fdfebd91f110
+C002-020,C002,Rio Tinto (Resolution Copper),20,2,ba9bc6f0a2e4
+C002-021,C002,Rio Tinto (Resolution Copper),21,18,b9bb306d6051
+C002-022,C002,Rio Tinto (Resolution Copper),22,26,a403d6c2c556
+C002-023,C002,Rio Tinto (Resolution Copper),23,32,3504cb2f10a9
+C002-024,C002,Rio Tinto (Resolution Copper),24,28,7fb121e651ed
+C002-025,C002,Rio Tinto (Resolution Copper),25,12,7f039c3dc631
+C002-026,C002,Rio Tinto (Resolution Copper),26,14,5772906eaad5
+C002-027,C002,Rio Tinto (Resolution Copper),27,21,4bf03eae3fbf
+C002-028,C002,Rio Tinto (Resolution Copper),28,20,478e69ee2464
+C002-029,C002,Rio Tinto (Resolution Copper),29,68,b3716128eaa6
+C002-030,C002,Rio Tinto (Resolution Copper),30,17,41679faf571f
+C002-031,C002,Rio Tinto (Resolution Copper),31,24,c76ffee10c06
+C002-032,C002,Rio Tinto (Resolution Copper),32,9,afbebaa91799
+C002-033,C002,Rio Tinto (Resolution Copper),33,2,5c4698b6e0d6
+C002-034,C002,Rio Tinto (Resolution Copper),34,10,464f6e1021eb
+C002-035,C002,Rio Tinto (Resolution Copper),35,20,887a5df2b5a6
+C002-036,C002,Rio Tinto (Resolution Copper),36,19,b00c5ae2b48a
+C002-037,C002,Rio Tinto (Resolution Copper),37,9,9cdfa87f4acb
+C002-038,C002,Rio Tinto (Resolution Copper),38,26,2def0dbf7f57
+C002-039,C002,Rio Tinto (Resolution Copper),39,32,8f470031d460
+C002-040,C002,Rio Tinto (Resolution Copper),40,21,4f33b42b7327
+C002-041,C002,Rio Tinto (Resolution Copper),41,11,64262c4eb8a7
+C002-042,C002,Rio Tinto (Resolution Copper),42,30,5e0741086345
+C002-043,C002,Rio Tinto (Resolution Copper),43,19,9fa0c8a93e57
+C002-044,C002,Rio Tinto (Resolution Copper),44,27,13e9361bab4c
+C002-045,C002,Rio Tinto (Resolution Copper),45,13,74023c63b0ca
+C002-046,C002,Rio Tinto (Resolution Copper),46,9,caf56f026b98
+C002-047,C002,Rio Tinto (Resolution Copper),47,12,b39e504f6a2c
+C002-048,C002,Rio Tinto (Resolution Copper),48,3,b9538499a544
+C002-049,C002,Rio Tinto (Resolution Copper),49,33,c68b6e16f287
+C002-050,C002,Rio Tinto (Resolution Copper),50,6,5fc066f642e2
+C002-051,C002,Rio Tinto (Resolution Copper),51,12,362b98f20d5f
+C002-052,C002,Rio Tinto (Resolution Copper),52,19,379306997e44
+C002-053,C002,Rio Tinto (Resolution Copper),53,14,fdb5cf037a05
+C002-054,C002,Rio Tinto (Resolution Copper),54,15,c6a1a2ab9c31
+C002-055,C002,Rio Tinto (Resolution Copper),55,21,fb603bfccf50
+C002-056,C002,Rio Tinto (Resolution Copper),56,10,8e1af34852a7
+C002-057,C002,Rio Tinto (Resolution Copper),57,15,2a9519682cd8
+C002-058,C002,Rio Tinto (Resolution Copper),58,27,c0fef00ca7db
+C002-059,C002,Rio Tinto (Resolution Copper),59,21,278ff4cd4c3e
+C003-001,C003,Kinross Gold,1,3,97964e00c229
+C003-002,C003,Kinross Gold,2,3,bddb9c105962
+C003-003,C003,Kinross Gold,3,5,907cdb009c94
+C003-004,C003,Kinross Gold,4,2,4124a1344540
+C003-005,C003,Kinross Gold,5,71,f91b790b04f2
+C003-006,C003,Kinross Gold,6,2,776646e300a5
+C003-007,C003,Kinross Gold,7,18,61dc09e970c1
+C003-008,C003,Kinross Gold,8,19,ecb75a70c8aa
+C003-009,C003,Kinross Gold,9,18,65ffa1754518
+C003-010,C003,Kinross Gold,10,12,cca675e70d89
+C003-011,C003,Kinross Gold,11,19,23e071212e54
+C003-012,C003,Kinross Gold,12,10,a5b8d94c29e8
+C003-013,C003,Kinross Gold,13,16,090dfe4a04de
+C003-014,C003,Kinross Gold,14,16,4e55c666322c
+C003-015,C003,Kinross Gold,15,16,61e12d5c1be3
+C003-016,C003,Kinross Gold,16,16,19b1d876ab2b
+C003-017,C003,Kinross Gold,17,20,89fb7943b00a
+C003-018,C003,Kinross Gold,18,34,2a8593f8a583
+C003-019,C003,Kinross Gold,19,23,311e3020d881
+C003-020,C003,Kinross Gold,20,15,0ec35d563c85
+C003-021,C003,Kinross Gold,21,12,3c311ab11b3b
+C003-022,C003,Kinross Gold,22,6,cce5e404d442
+C003-023,C003,Kinross Gold,23,17,c2aac9bffcd3
+C003-024,C003,Kinross Gold,24,19,c8d9f41fdd28
+C003-025,C003,Kinross Gold,25,9,3c087fea755f
+C003-026,C003,Kinross Gold,26,8,3b2efd8baabc
+C003-027,C003,Kinross Gold,27,9,207e953e1766
+C003-028,C003,Kinross Gold,28,10,eb361cba10b3
+C003-029,C003,Kinross Gold,29,5,aa72e3b17bf6
+C003-030,C003,Kinross Gold,30,10,dd1e00a2002f
+C003-031,C003,Kinross Gold,31,3,b356e9e938c5
+C003-032,C003,Kinross Gold,32,1,aaf87fe57ae6
+C003-033,C003,Kinross Gold,33,23,7759534f8ced
+C003-034,C003,Kinross Gold,34,1,5b5aafe6b9e2
+C003-035,C003,Kinross Gold,35,18,d9688ecf5c51
+C003-036,C003,Kinross Gold,36,1,e09212c7d3ea
+C003-037,C003,Kinross Gold,37,26,c8776b4189e3
+C003-038,C003,Kinross Gold,38,9,8743517a2fc4
+C003-039,C003,Kinross Gold,39,17,456c26bf99d0
+C003-040,C003,Kinross Gold,40,16,db905f0e7e10
+C003-041,C003,Kinross Gold,41,7,9fb97df7aee4
+C003-042,C003,Kinross Gold,42,6,e1e470c1a26a
+C003-043,C003,Kinross Gold,43,8,d67ca5ac03fa
+C003-044,C003,Kinross Gold,44,16,c6d4b623e142
+C003-045,C003,Kinross Gold,45,20,5a7dd60e9036
+C003-046,C003,Kinross Gold,46,13,77ebb3fb228b
+C003-047,C003,Kinross Gold,47,13,711c61f32111
+C003-048,C003,Kinross Gold,48,13,5be7ce071ca0
+C003-049,C003,Kinross Gold,49,19,ce5bf4d48e26
+C003-050,C003,Kinross Gold,50,4,b56ee4d0545e
+C003-051,C003,Kinross Gold,51,2,5a883ad14dd8
+C003-052,C003,Kinross Gold,52,8,c54ff04e74e6
+C003-053,C003,Kinross Gold,53,2,ceb0aa490291
+C003-054,C003,Kinross Gold,54,4,8cb3cb8bfcb0
+C003-055,C003,Kinross Gold,55,2,470175dd72c5
+C003-056,C003,Kinross Gold,56,1,649df08a448e
+C003-057,C003,Kinross Gold,57,2,3cf1b26b8c8d
+C003-058,C003,Kinross Gold,58,5,2310638ea277
+C004-001,C004,Newmont,1,4,d0585fb8ea05
+C004-002,C004,Newmont,2,4,befcc308360c
+C004-003,C004,Newmont,3,1,1bf3994417be
+C004-004,C004,Newmont,4,4,202f6ee2d38f
+C004-005,C004,Newmont,5,5,953dfaf6cc7e
+C004-006,C004,Newmont,6,6,c49638027cb4
+C004-007,C004,Newmont,7,99,93b573425b2f
+C004-008,C004,Newmont,8,3,e6c0d9d8d7d8
+C004-009,C004,Newmont,9,81,d2be01a3d5cf
+C004-010,C004,Newmont,10,5,cd9be2301640
+C004-011,C004,Newmont,11,13,84725f3e800a
+C004-012,C004,Newmont,12,24,d604c4e90ef0
+C004-013,C004,Newmont,13,27,8162e29ce914
+C004-014,C004,Newmont,14,29,cafa027fa117
+C004-015,C004,Newmont,15,27,b55c70ee82e7
+C004-016,C004,Newmont,16,28,f23b3304832d
+C004-017,C004,Newmont,17,12,fe898e6b6164
+C004-018,C004,Newmont,18,19,5075f5324869
+C004-019,C004,Newmont,19,9,dad96ebf5905
+C004-020,C004,Newmont,20,16,5040ada15746
+C004-021,C004,Newmont,21,20,552d48da148b
+C004-022,C004,Newmont,22,6,9e5fae48d2a8
+C004-023,C004,Newmont,23,10,d6498c15383f
+C004-024,C004,Newmont,24,1,ee986745b6b0
+C004-025,C004,Newmont,25,13,c0e1f0429f46
+C004-026,C004,Newmont,26,9,5579489620fb
+C004-027,C004,Newmont,27,9,09887dd57a5d
+C004-028,C004,Newmont,28,10,d221e18da21f
+C004-029,C004,Newmont,29,11,472adbd662f3
+C004-030,C004,Newmont,30,19,2924b2a636da
+C004-031,C004,Newmont,31,25,43cf6606cef0
+C004-032,C004,Newmont,32,17,23cdb7514ba2
+C004-033,C004,Newmont,33,9,66f8c5bc688d
+C004-034,C004,Newmont,34,6,4a4476112900
+C004-035,C004,Newmont,35,2,2cad75ae6f62
+C004-036,C004,Newmont,36,13,0c584f950c52
+C004-037,C004,Newmont,37,13,d3ef5dcf0df6
+C004-038,C004,Newmont,38,21,2e702587796e
+C004-039,C004,Newmont,39,11,d200f75cc071
+C004-040,C004,Newmont,40,16,3b87820d7c76
+C004-041,C004,Newmont,41,26,dc62b0bb45f8
+C004-042,C004,Newmont,42,4,4ee26b93a2aa
+C004-043,C004,Newmont,43,5,6b220b40ae44
+C004-044,C004,Newmont,44,4,071c5bf055a8
+C004-045,C004,Newmont,45,11,07b6f33f45b6
+C004-046,C004,Newmont,46,38,8f6033c04580
+C004-047,C004,Newmont,47,113,c16297dbbd0f
+C004-048,C004,Newmont,48,112,3910ceaec1a4
+C005-001,C005,Teck (Red Dog Operations),1,5,57fa1ecdf941
+C005-002,C005,Teck (Red Dog Operations),2,1,1bf3994417be
+C005-003,C005,Teck (Red Dog Operations),3,4,42783c04b4ff
+C005-004,C005,Teck (Red Dog Operations),4,5,3c3ab3572887
+C005-005,C005,Teck (Red Dog Operations),5,41,aa75d76ce859
+C005-006,C005,Teck (Red Dog Operations),6,27,20858fc52285
+C005-007,C005,Teck (Red Dog Operations),7,8,cf2e7f04162a
+C005-008,C005,Teck (Red Dog Operations),8,1,b917c59dfe9d
+C005-009,C005,Teck (Red Dog Operations),9,16,7e55a6959eed
+C005-010,C005,Teck (Red Dog Operations),10,22,c5802276f95a
+C005-011,C005,Teck (Red Dog Operations),11,29,6d2490cb386d
+C005-012,C005,Teck (Red Dog Operations),12,33,f17087682811
+C005-013,C005,Teck (Red Dog Operations),13,15,c83cd606864e
+C005-014,C005,Teck (Red Dog Operations),14,22,079f41a7d7f9
+C005-015,C005,Teck (Red Dog Operations),15,16,8d541350047f
+C005-016,C005,Teck (Red Dog Operations),16,30,c560910f546d
+C005-017,C005,Teck (Red Dog Operations),17,15,ca63d1a9e25b
+C005-018,C005,Teck (Red Dog Operations),18,19,0176895b4f82
+C005-019,C005,Teck (Red Dog Operations),19,19,ff4080e41bb5
+C005-020,C005,Teck (Red Dog Operations),20,7,5eea79793a91
+C005-021,C005,Teck (Red Dog Operations),21,1,388d8a453ff2
+C005-022,C005,Teck (Red Dog Operations),22,29,0e9826c14238
+C005-023,C005,Teck (Red Dog Operations),23,23,2cc7b22f68ed
+C005-024,C005,Teck (Red Dog Operations),24,14,6411b0f544d3
+C005-025,C005,Teck (Red Dog Operations),25,19,ee73f3b5c116
+C005-026,C005,Teck (Red Dog Operations),26,13,4fdbc2492015
+C005-027,C005,Teck (Red Dog Operations),27,15,97b9a2f07943
+C005-028,C005,Teck (Red Dog Operations),28,17,6d0eabe2977f
+C005-029,C005,Teck (Red Dog Operations),29,14,d509feb92ea6
+C005-030,C005,Teck (Red Dog Operations),30,10,6394d72ebeed
+C005-031,C005,Teck (Red Dog Operations),31,27,09ed17cd25f5
+C005-032,C005,Teck (Red Dog Operations),32,16,b034943e46ad
+C005-033,C005,Teck (Red Dog Operations),33,2,9f87c05bfe52
+C005-034,C005,Teck (Red Dog Operations),34,68,43234db50d2e
+C005-035,C005,Teck (Red Dog Operations),35,17,813523abfd3d
+C005-036,C005,Teck (Red Dog Operations),36,25,5358693d0121
+C005-037,C005,Teck (Red Dog Operations),37,30,f8c669210629
+C005-038,C005,Teck (Red Dog Operations),38,45,dbda3af63945
+C005-039,C005,Teck (Red Dog Operations),39,29,7f7ce7c02f92
+C005-040,C005,Teck (Red Dog Operations),40,9,9a9388bf58e7
+C005-041,C005,Teck (Red Dog Operations),41,35,22ef75712da4
+C006-001,C006,Teck / NewRange Copper Nickel,1,5,807cd0078ffe
+C006-002,C006,Teck / NewRange Copper Nickel,2,1,1bf3994417be
+C006-003,C006,Teck / NewRange Copper Nickel,3,3,6eb2a540fc27
+C006-004,C006,Teck / NewRange Copper Nickel,4,3,80b45d5124bb
+C006-005,C006,Teck / NewRange Copper Nickel,5,2,e8fed830ee31
+C006-006,C006,Teck / NewRange Copper Nickel,6,77,95755dfeaa81
+C006-007,C006,Teck / NewRange Copper Nickel,7,99,d7a8864c78d4
+C006-008,C006,Teck / NewRange Copper Nickel,8,1,66a410f34710
+C006-009,C006,Teck / NewRange Copper Nickel,9,101,94f75737f627
+C006-010,C006,Teck / NewRange Copper Nickel,10,8,1f849d282674
+C006-011,C006,Teck / NewRange Copper Nickel,11,1,b917c59dfe9d
+C006-012,C006,Teck / NewRange Copper Nickel,12,19,2bde566b5b17
+C006-013,C006,Teck / NewRange Copper Nickel,13,28,af95f2746554
+C006-014,C006,Teck / NewRange Copper Nickel,14,35,428ab5fb994b
+C006-015,C006,Teck / NewRange Copper Nickel,15,29,df2f6e238c37
+C006-016,C006,Teck / NewRange Copper Nickel,16,21,96d8c8e58d03
+C006-017,C006,Teck / NewRange Copper Nickel,17,22,7a8b54737893
+C006-018,C006,Teck / NewRange Copper Nickel,18,13,fc9b5bcc7669
+C006-019,C006,Teck / NewRange Copper Nickel,19,34,6d985008263a
+C006-020,C006,Teck / NewRange Copper Nickel,20,21,2f652f461f37
+C006-021,C006,Teck / NewRange Copper Nickel,21,23,ddfc481d2e72
+C006-022,C006,Teck / NewRange Copper Nickel,22,10,61461bc66d51
+C006-023,C006,Teck / NewRange Copper Nickel,23,18,af1059cf46ee
+C006-024,C006,Teck / NewRange Copper Nickel,24,1,388d8a453ff2
+C006-025,C006,Teck / NewRange Copper Nickel,25,19,3e334d1f859a
+C006-026,C006,Teck / NewRange Copper Nickel,26,6,1f8d99212fef
+C006-027,C006,Teck / NewRange Copper Nickel,27,18,9e2316689776
+C006-028,C006,Teck / NewRange Copper Nickel,28,8,828fbd97f4c2
+C006-029,C006,Teck / NewRange Copper Nickel,29,21,403d840f62e7
+C006-030,C006,Teck / NewRange Copper Nickel,30,21,cc9a0235a2a6
+C006-031,C006,Teck / NewRange Copper Nickel,31,7,446ec063b0a0
+C006-032,C006,Teck / NewRange Copper Nickel,32,12,54da70d42888
+C006-033,C006,Teck / NewRange Copper Nickel,33,9,e288e72a537e
+C006-034,C006,Teck / NewRange Copper Nickel,34,3,5fcc69709aab
+C006-035,C006,Teck / NewRange Copper Nickel,35,17,9e113635da3b
+C006-036,C006,Teck / NewRange Copper Nickel,36,18,0786430cb77f
+C006-037,C006,Teck / NewRange Copper Nickel,37,25,5358693d0121
+C006-038,C006,Teck / NewRange Copper Nickel,38,39,bceb3992bd66
+C006-039,C006,Teck / NewRange Copper Nickel,39,6,ddd7d5ff982c
+C006-040,C006,Teck / NewRange Copper Nickel,40,36,5661e8718557
+C007-001,C007,Kinross Gold (Kettle River),1,4,207548c9477d
+C007-002,C007,Kinross Gold (Kettle River),2,4,8bff404b9739
+C007-003,C007,Kinross Gold (Kettle River),3,47,b468d6dc0cb7
+C007-004,C007,Kinross Gold (Kettle River),4,2,4124a1344540
+C007-005,C007,Kinross Gold (Kettle River),5,41,2a5f980b2e20
+C007-006,C007,Kinross Gold (Kettle River),6,95,8e207a124f9f
+C007-007,C007,Kinross Gold (Kettle River),7,2,776646e300a5
+C007-008,C007,Kinross Gold (Kettle River),8,29,20aa6274dd91
+C007-009,C007,Kinross Gold (Kettle River),9,31,b53ad7a0162e
+C007-010,C007,Kinross Gold (Kettle River),10,17,50a1308263f0
+C007-011,C007,Kinross Gold (Kettle River),11,18,af24a8878e25
+C007-012,C007,Kinross Gold (Kettle River),12,30,318fa0dd78a2
+C007-013,C007,Kinross Gold (Kettle River),13,28,04e7bea56a15
+C007-014,C007,Kinross Gold (Kettle River),14,27,b933d64ba28f
+C007-015,C007,Kinross Gold (Kettle River),15,36,336439d924b7
+C007-016,C007,Kinross Gold (Kettle River),16,18,7131c0c4e2f6
+C007-017,C007,Kinross Gold (Kettle River),17,25,73ca71065cee
+C007-018,C007,Kinross Gold (Kettle River),18,40,ce723e8a310d
+C007-019,C007,Kinross Gold (Kettle River),19,34,c21d9a82565f
+C007-020,C007,Kinross Gold (Kettle River),20,14,828ecb9a9071
+C007-021,C007,Kinross Gold (Kettle River),21,20,6f37995fd669
+C007-022,C007,Kinross Gold (Kettle River),22,3,b356e9e938c5
+C007-023,C007,Kinross Gold (Kettle River),23,28,73b040619daf
+C007-024,C007,Kinross Gold (Kettle River),24,24,b652a8539156
+C007-025,C007,Kinross Gold (Kettle River),25,19,1e9805acf2d3
+C007-026,C007,Kinross Gold (Kettle River),26,22,b2e62dc0c6db
+C007-027,C007,Kinross Gold (Kettle River),27,21,9c1a8bf96fa4
+C007-028,C007,Kinross Gold (Kettle River),28,13,ecadef39d60a
+C007-029,C007,Kinross Gold (Kettle River),29,17,80bb3c8f3b53
+C007-030,C007,Kinross Gold (Kettle River),30,16,855bb5f2338b
+C007-031,C007,Kinross Gold (Kettle River),31,21,d64eeaf82f2a
+C007-032,C007,Kinross Gold (Kettle River),32,23,e38d83c74bd7
+C007-033,C007,Kinross Gold (Kettle River),33,42,278c2131675b
+C007-034,C007,Kinross Gold (Kettle River),34,10,efa3706e447e
+C007-035,C007,Kinross Gold (Kettle River),35,10,9f857b74982c
+C007-036,C007,Kinross Gold (Kettle River),36,7,503c33c68a2d
+C007-037,C007,Kinross Gold (Kettle River),37,2,5a883ad14dd8
+C007-038,C007,Kinross Gold (Kettle River),38,7,25187088f4d1
+C007-039,C007,Kinross Gold (Kettle River),39,4,46b144e54f2f
+C007-040,C007,Kinross Gold (Kettle River),40,2,fb7d8709a3c9
+C007-041,C007,Kinross Gold (Kettle River),41,2,cef65dbcaf27
+C007-042,C007,Kinross Gold (Kettle River),42,2,b4c97d35bc99
+C007-043,C007,Kinross Gold (Kettle River),43,2,48cbfced46c5
+C007-044,C007,Kinross Gold (Kettle River),44,2,79f01dfd7132
+C007-045,C007,Kinross Gold (Kettle River),45,2,ceb0aa490291
+C007-046,C007,Kinross Gold (Kettle River),46,3,b979b2821134
+C007-047,C007,Kinross Gold (Kettle River),47,4,8cb3cb8bfcb0
+C007-048,C007,Kinross Gold (Kettle River),48,2,470175dd72c5
+C007-049,C007,Kinross Gold (Kettle River),49,1,649df08a448e
+C007-050,C007,Kinross Gold (Kettle River),50,60,0a4135501cc7
+C008-001,C008,Freeport-McMoRan,1,4,bc115c9c1a6e
+C008-002,C008,Freeport-McMoRan,2,3,813ddfe27d0b
+C008-003,C008,Freeport-McMoRan,3,1,1bf3994417be
+C008-004,C008,Freeport-McMoRan,4,5,c96618009f8b
+C008-005,C008,Freeport-McMoRan,5,2,1f4165eb572f
+C008-006,C008,Freeport-McMoRan,6,3,257d992ced01
+C008-007,C008,Freeport-McMoRan,7,1,9b6f3f076617
+C008-008,C008,Freeport-McMoRan,8,87,f1eef6231d84
+C008-009,C008,Freeport-McMoRan,9,38,ce951498c726
+C008-010,C008,Freeport-McMoRan,10,1,55f8ebc805e6
+C008-011,C008,Freeport-McMoRan,11,101,6823512a8dd9
+C008-012,C008,Freeport-McMoRan,12,256,14d8dc14432a
+C008-013,C008,Freeport-McMoRan,13,62,a93aa2e67f83
+C008-014,C008,Freeport-McMoRan,14,1,56663729aef0
+C008-015,C008,Freeport-McMoRan,15,2,a9e8312741eb
+C008-016,C008,Freeport-McMoRan,16,42,07a94161af8b
+C008-017,C008,Freeport-McMoRan,17,48,a6bdf8e92eb4
+C008-018,C008,Freeport-McMoRan,18,48,3667ef853ddc
+C008-019,C008,Freeport-McMoRan,19,28,bf81a5d12e9c
+C008-020,C008,Freeport-McMoRan,20,55,442d377b443e
+C008-021,C008,Freeport-McMoRan,21,1,159af34715c3
+C008-022,C008,Freeport-McMoRan,22,67,9b9d3b8993d7
+C008-023,C008,Freeport-McMoRan,23,1,cf03bafe4512
+C008-024,C008,Freeport-McMoRan,24,113,940add7bf631
+C008-025,C008,Freeport-McMoRan,25,4,cb152c8fc133
+C008-026,C008,Freeport-McMoRan,26,34,9322b3bbd6c6
+C008-027,C008,Freeport-McMoRan,27,31,f653f93a5d6f
+C008-028,C008,Freeport-McMoRan,28,63,60fec3a9e91f
+C008-029,C008,Freeport-McMoRan,29,3,cfce11fd208e

@@ -1,0 +1,32 @@
+term_id,label,main_set_postings_with_term,main_set_n,main_set_share,comparison_postings_with_term,comparison_n,comparison_share,dictionary
+license_to_operate,License to operate,8,34,0.24,4,8,0.5,main
+social_license,Social license,1,34,0.03,3,8,0.38,main
+risk,Risk,28,34,0.82,6,8,0.75,main
+reputation,Reputation,12,34,0.35,2,8,0.25,main
+trust,Trust,19,34,0.56,3,8,0.38,main
+sentiment,Sentiment,14,34,0.41,2,8,0.25,main
+opposition,Opposition or controversy,6,34,0.18,0,8,0.0,main
+issues_management,Issues or crisis management,14,34,0.41,1,8,0.12,main
+spokesperson,Spokesperson or media duty,18,34,0.53,0,8,0.0,main
+messaging,Messaging and narrative,14,34,0.41,1,8,0.12,main
+permitting,Permitting and approvals,18,34,0.53,6,8,0.75,main
+public_meetings,Public meetings,15,34,0.44,0,8,0.0,main
+elected_officials,Elected or government officials,26,34,0.76,3,8,0.38,main
+nonprofits,Nonprofits and civic groups,28,34,0.82,5,8,0.62,main
+community_benefit,Community benefit or investment,18,34,0.53,4,8,0.5,main
+philanthropy,Grants and sponsorship,27,34,0.79,2,8,0.25,main
+workforce,Workforce and education,26,34,0.76,7,8,0.88,main
+energy_water,Energy and water,20,34,0.59,1,8,0.12,main
+transparency,Transparency and public reporting,9,34,0.26,3,8,0.38,main
+measurement,Measurement and data,22,34,0.65,4,8,0.5,main
+good_neighbor,Good neighbor,3,34,0.09,0,8,0.0,main
+infrastructure_growth,Supporting growth or delivery,31,34,0.91,1,8,0.12,main
+extractive_experience,Infrastructure or extractive-sector experience,25,34,0.74,7,8,0.88,main
+grievance,Grievance or complaints process,0,34,0.0,2,8,0.25,comparison additions
+social_performance,Social performance,0,34,0.0,6,8,0.75,comparison additions
+social_investment,Social investment,0,34,0.0,3,8,0.38,comparison additions
+stakeholder_engagement,Stakeholder engagement,7,34,0.21,6,8,0.75,comparison additions
+indigenous_tribal,Indigenous or tribal relations,4,34,0.12,5,8,0.62,comparison additions
+media_relations,Media relations (broad),18,34,0.53,2,8,0.25,comparison additions
+social_risk,Social risk,2,34,0.06,3,8,0.38,comparison additions
+community_support,Community support or acceptance,0,34,0.0,2,8,0.25,comparison additions
