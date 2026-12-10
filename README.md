@@ -2,7 +2,7 @@
 
 A corpus of job advertisements for community-facing roles in the AI and data center industry, 2024 to 2026, with a codebook for analyzing how companies describe this work.
 
-**Status (4 December 2026, v0.8):** 53 records from 10 companies; 37 confirmed listed, 9 unverified, 7 removed. 34 full-text captures from seven companies (Anthropic 8, Meta 6, Amazon 6, Microsoft 6, Google 5, OpenAI 2, Oracle 1), each checked against its live page by checksum; 27 are U.S. postings. No coding yet. 42 records are U.S., 10 are outside the U.S., and 1 has no stated location. 23 of the captured postings carry a posting date taken from the employer's own job board; dates on other records come from the earlier collection and are not confirmed. Analysis-ready tables built from the 34 captures are in `data/structured/` (see the data dictionary). Each of the 9 unverified records was checked against its employer's job board on 4 December 2026 and not found there (see the notes column). Internet Archive snapshots exist for every capture, but the Microsoft snapshots do not hold the posting text and the OpenAI snapshots hold it only in the page source; PDFs of those pages are needed as the archival record. Counts are record counts, not a verified count of unique job requisitions: one row may duplicate another (L008 and L009), one row bundles six listings (L031), and three records (L039, L041, L046) are adjacent specialist roles kept for a scope sensitivity test.
+**Status (4 December 2026, v0.8):** 53 records from 10 companies; 37 confirmed listed, 9 unverified, 7 removed. 34 full-text captures from seven companies (Anthropic 8, Meta 6, Amazon 6, Microsoft 6, Google 5, OpenAI 2, Oracle 1), each checked against its live page by checksum; 27 are U.S. postings. No completed human coding; an AI-only v0.2 instrument pilot is documented separately. 42 records are U.S., 10 are outside the U.S., and 1 has no stated location. 23 of the captured postings carry a posting date taken from the employer's own job board; dates on other records come from the earlier collection and are not confirmed. Analysis-ready tables built from the 34 captures are in `data/structured/` (see the data dictionary). Each of the 9 unverified records was checked against its employer's job board on 4 December 2026 and not found there (see the notes column). Internet Archive snapshots exist for every capture, but the Microsoft snapshots do not hold the posting text and the OpenAI snapshots hold it only in the page source; PDFs of those pages are needed as the archival record. Counts are record counts, not a verified count of unique job requisitions: one row may duplicate another (L008 and L009), one row bundles six listings (L031), and three records (L039, L041, L046) are adjacent specialist roles kept for a scope sensitivity test.
 
 ## Research question
 
@@ -17,7 +17,8 @@ Job advertisements are written for applicants, not for the public, so they tend 
 | `data/listings.csv` | One row per listing: company, title, location, dates, salary, source, verification status |
 | `data/coding_sheet.csv` | One row per listing, empty coding columns (filled during analysis) |
 | `docs/data_dictionary.md` | Definition of every column in both files |
-| `docs/codebook.md` | Coding dimensions, categories and decision rules |
+| `docs/codebook_v04.md` | Current working codebook (v0.4, 7 December 2026); older versions retained |
+| `docs/coding_workflow_v04.md` | Source verification, sentence segmentation, human pilot and reliability workflow |
 | `docs/capture_protocol.md` | How listings are found, verified, captured and archived |
 | `excerpts/` | Short quoted excerpts from postings, one file per listing (added at capture) |
 | `captures/full_text/` | Full posting captures. Kept locally and not published; see "Access to full texts" |
@@ -69,3 +70,7 @@ See `CITATION.cff`. Data and documentation are licensed under CC BY 4.0 (`LICENS
 
 ## v0.5 U.S.-first study
 43 candidate records; 35 US-only, 6 non-US, 1 cross-border, 1 unknown (see geography crosswalk for authoritative counts). Two new employer requisitions; no new full-text captures. See `data/geography/` and `docs/us_first_protocol.md`. Older counts above refer to v0.4.
+
+## Working codebook and coding readiness (9 December 2026)
+
+Version 0.4 is the working codebook; the data release remains v0.8 plus unreleased changes. Eight U.S. mining comparison postings from five companies are documented in `docs/comparison_set.md`. The v0.4 blank posting-level sheets cover all 34 captured data-center postings and all eight comparison postings. See `docs/coding_workflow_v04.md` for the source audit, mining section review, sentence-level packet builder and proposed independent human reliability sample. No source re-verification, final v0.4 sentence counts, completed human codes or reliability coefficients are claimed. The original full-text archive must be restored locally. The 870 main paragraph/list-item rows and 372 comparison line rows are legacy indexes, not v0.4 sentence counts. Legacy coding files and AI pilot remain intact.

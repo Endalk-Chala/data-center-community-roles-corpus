@@ -1,0 +1,43 @@
+posting_id,sector,template_group,us_scope,scope_review,pilot,reliability_candidate,selection_reason
+L002,data_center,MET-1,yes,candidate,no,yes,First non-pilot candidate by stable ID within US template group
+L003,data_center,MET-2,yes,candidate,yes,,
+L004,data_center,MET-2,yes,candidate,no,yes,First non-pilot candidate by stable ID within US template group
+L005,data_center,MET-3,yes,candidate,no,yes,First non-pilot candidate by stable ID within US template group
+L009,data_center,ANT-1,yes,identity_review,yes,,
+L012,data_center,ANT-1,yes,candidate,no,yes,First non-pilot candidate by stable ID within US template group
+L013,data_center,ANT-1,yes,candidate,no,,
+L014,data_center,ANT-1,yes,candidate,no,,
+L015,data_center,ANT-1,yes,candidate,no,,
+L016,data_center,OAI-1,yes,candidate,yes,,
+L017,data_center,AMZ-1,yes,candidate,no,yes,First non-pilot candidate by stable ID within US template group
+L018,data_center,GOO-1,yes,candidate,yes,,
+L020,data_center,ANT-2,no,candidate,no,,
+L021,data_center,ANT-1,no,candidate,no,,
+L024,data_center,MSF-1,yes,candidate,yes,,
+L028,data_center,ORA-1,yes,candidate,no,yes,First non-pilot candidate by stable ID within US template group
+L029,data_center,GOO-2,yes,candidate,no,yes,First non-pilot candidate by stable ID within US template group
+L033,data_center,MET-2,yes,candidate,no,,
+L034,data_center,MET-4,no,candidate,no,,
+L035,data_center,AMZ-2,yes,candidate,no,yes,First non-pilot candidate by stable ID within US template group
+L037,data_center,AMZ-3,no,candidate,no,,
+L039,data_center,AMZ-4,yes,adjacent_sensitivity,no,,
+L040,data_center,MSF-1,yes,candidate,no,yes,First non-pilot candidate by stable ID within US template group
+L042,data_center,AMZ-1,yes,candidate,yes,,
+L043,data_center,GOO-3,yes,candidate,no,yes,First non-pilot candidate by stable ID within US template group
+L044,data_center,GOO-1,yes,candidate,no,yes,First non-pilot candidate by stable ID within US template group
+L045,data_center,GOO-4,no,candidate,no,,
+L046,data_center,AMZ-4,yes,adjacent_sensitivity,no,,
+L047,data_center,MSF-1,yes,candidate,no,,
+L048,data_center,MSF-1,yes,candidate,no,,
+L049,data_center,MSF-2,no,candidate,no,,
+L050,data_center,MSF-2,no,candidate,no,,
+L052,data_center,ANT-3,yes,candidate,no,yes,First non-pilot candidate by stable ID within US template group
+L053,data_center,OAI-1,yes,candidate,no,yes,First non-pilot candidate by stable ID within US template group
+C001,mining,,yes,candidate,yes,,
+C002,mining,,yes,candidate,no,yes,All non-pilot mining postings proposed for independent coding
+C003,mining,,yes,candidate,yes,,
+C004,mining,,yes,candidate,no,yes,All non-pilot mining postings proposed for independent coding
+C005,mining,,yes,candidate,no,yes,All non-pilot mining postings proposed for independent coding
+C006,mining,,yes,candidate,no,yes,All non-pilot mining postings proposed for independent coding
+C007,mining,,yes,candidate,no,yes,All non-pilot mining postings proposed for independent coding
+C008,mining,,yes,candidate,no,yes,All non-pilot mining postings proposed for independent coding

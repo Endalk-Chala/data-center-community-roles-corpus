@@ -67,3 +67,6 @@
 - Added `docs/codebook_v02_draft.md`, a draft codebook for review. It moves coding of duties and qualifications to the segment level and sorts duties into communication and reputation functions and community-directed functions. Not yet piloted; `docs/codebook.md` (v0.1) remains the codebook of record until the pilot is done.
 - Added `data/structured/posting_coding_sheet_v02.csv`, a blank posting-level coding sheet for the draft codebook. The segment-level coding sheet contains posting text and is kept in the private archive.
 - Added license files: CC BY 4.0 for data and documentation, MIT for scripts.
+
+- 2026-12-07: Working codebook v0.4 adopted; adds `engagement_purpose`, `internal_change`, `reports_to_text`, `decision_authority` (see `docs/codebook_v04.md`).
+- 2026-12-09: Added v0.4 blank posting-level sheets for 34 data-center and eight mining captures, pending source audit and mining section map, private sentence-unit builder, proposed human pilot/holdout plan, nominal Cohen's kappa script and synthetic tests. Updated README/data dictionary. Original datasets, indexes, captures and pilot codes not replaced. No claim of new capture verification, human coding, or reliability results. See `docs/coding_workflow_v04.md`.

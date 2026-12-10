@@ -10,3 +10,7 @@ captures/segment_coding_sheet.csv
 captures/comparison/
 captures/coded/
 captures/units_v03.csv
+
+# v0.4 private coder packets and local source verification outputs
+captures/coded/
+captures/units_v04.csv

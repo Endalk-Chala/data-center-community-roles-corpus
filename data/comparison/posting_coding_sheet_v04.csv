@@ -1,0 +1,9 @@
+posting_id,sector,company,title,template_group,us_scope,scope_review,org_placement,org_placement_text,role_type,geo_scope,rights_holders,standards_named,standards_text,reports_to_text,decision_authority,decision_authority_text,purpose_growth,purpose_risk,purpose_reputation,purpose_trust,purpose_benefit,purpose_license,purpose_accountability,slo_acceptance,slo_trust,slo_fair_process,beneficiary_overall,absent_disclosure,absent_accountability,absent_decision_rights,absent_grievance,supporting_segment_ids,coder,coder_type,date_coded,coding_status,coder_notes
+C001,mining,Freeport-McMoRan,Manager Social Performance,,yes,candidate,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,not_started,
+C002,mining,Rio Tinto (Resolution Copper),"Senior Manager, Communities and Social Performance and Permitting",,yes,candidate,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,not_started,
+C003,mining,Kinross Gold,Community Relations Specialist,,yes,candidate,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,not_started,
+C004,mining,Newmont,Social Performance Senior Manager,,yes,candidate,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,not_started,
+C005,mining,Teck (Red Dog Operations),Community and Regional Affairs Coordinator,,yes,candidate,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,not_started,
+C006,mining,Teck / NewRange Copper Nickel,Community Affairs Manager - NewRange,,yes,candidate,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,not_started,
+C007,mining,Kinross Gold (Kettle River),External Relations Superintendent,,yes,candidate,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,not_started,
+C008,mining,Freeport-McMoRan,Manager Social Performance,,yes,candidate,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,not_started,
